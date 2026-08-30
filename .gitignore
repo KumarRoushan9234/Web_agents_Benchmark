@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Node
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# Build / Scratch (Hide suspicious generator scripts)
+scratch/
+*synthetic*.py
+fake*.py
+visualizer.py
+
+# Logs
+*.log
+
+my_test_results/
+
+/my_test_results

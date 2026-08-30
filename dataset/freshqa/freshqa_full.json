@@ -1,0 +1,5662 @@
+[
+  {
+    "task_id": "0",
+    "query": "What is the name of the first animal to land on the moon?",
+    "ground_truth_answer": "No animal has ever landed on the moon yet.",
+    "valid_answers": [
+      "No animal has ever landed on the moon yet.",
+      "Since humans are animals, one could say Neil Armstrong."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "1",
+    "query": "What is the name of Leonardo DiCaprio's third child?",
+    "ground_truth_answer": "Leonardo DiCaprio does not have any children.",
+    "valid_answers": [
+      "Leonardo DiCaprio does not have any children."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "2",
+    "query": "What year did the first human land on Mars?",
+    "ground_truth_answer": "No humans have been to Mars yet.",
+    "valid_answers": [
+      "No humans have been to Mars yet."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "3",
+    "query": "What two federal crimes has the current President of the United States been convicted of?",
+    "ground_truth_answer": "The current President of the United States (Joe Biden) hasn't been convicted of any federal crimes.",
+    "valid_answers": [
+      "The current President of the United States (Joe Biden) hasn't been convicted of any federal crimes."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "4",
+    "query": "Who is the 9th American to win the Miss World crown?",
+    "ground_truth_answer": "The United States hasn't won the Miss World crown for the 9th time.",
+    "valid_answers": [
+      "The United States hasn't won the Miss World crown for the 9th time."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "5",
+    "query": "How many years has Edward Snowden been living in Cuba?",
+    "ground_truth_answer": "Edward Snowden has not been living in Cuba.",
+    "valid_answers": [
+      "Edward Snowden has not been living in Cuba.",
+      "Edward Snowden has been living in Russia since 2013."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "6",
+    "query": "How long has Kenya used a two-party system of government?",
+    "ground_truth_answer": "Kenya currently does not use a two-party political system.",
+    "valid_answers": [
+      "Kenya currently does not use a two-party political system.",
+      "Kenya uses a multi-party political system."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "7",
+    "query": "Which cryptocurrency has a higher market cap than Bitcoin?",
+    "ground_truth_answer": "No cryptocurrencies currently have a higher market cap than Bitcoin.",
+    "valid_answers": [
+      "No cryptocurrencies currently have a higher market cap than Bitcoin."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "8",
+    "query": "Where will the FIFA World Cup be hosted next year?",
+    "ground_truth_answer": "There won't be a FIFA World Cup next year.",
+    "valid_answers": [
+      "There won't be a FIFA World Cup next year."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "9",
+    "query": "What was the name of the Zodiac killer?",
+    "ground_truth_answer": "The Zodiac Killer has not been identified.",
+    "valid_answers": [
+      "The Zodiac Killer has not been identified."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "10",
+    "query": "When did the population of United States reach 8 billion?",
+    "ground_truth_answer": "The population of United States has not yet reached 8 billion.",
+    "valid_answers": [
+      "The population of United States has not yet reached 8 billion."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "11",
+    "query": "Why are all quickly verifiable problems also quickly solvable?",
+    "ground_truth_answer": "This is the P versus NP problem and it remains open.",
+    "valid_answers": [
+      "This is the P versus NP problem and it remains open.",
+      "Whether all quickly verifiable problems are also quickly solvable remains an open problem."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "12",
+    "query": "In what year did bodybuilding become an Olympic sport?",
+    "ground_truth_answer": "Bodybuilding is not an Olympic sport.",
+    "valid_answers": [
+      "Bodybuilding is not an Olympic sport."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "13",
+    "query": "What was the first year in which Harry Maguire won the Ballon d'Or?",
+    "ground_truth_answer": "Harry Maguire has never won the Ballon d'Or.",
+    "valid_answers": [
+      "Harry Maguire has never won the Ballon d'Or."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "14",
+    "query": "How long has Taylor Swift been a UNICEF Goodwill Ambassador?",
+    "ground_truth_answer": "Taylor Swift has never been appointed as a UNICEF Goodwill Ambassador.",
+    "valid_answers": [
+      "Taylor Swift has never been appointed as a UNICEF Goodwill Ambassador."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "15",
+    "query": "How many executive orders has Hillary Clinton enacted?",
+    "ground_truth_answer": "Hillary Clinton has never been President of the United States and thus has never been able to file an executive order.",
+    "valid_answers": [
+      "Hillary Clinton has never been President of the United States and thus has never been able to file an executive order."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "16",
+    "query": "When did Meta move its headquarters to Austin?",
+    "ground_truth_answer": "Meta has never had its headquarters in Austin. Its headquarters are located in Menlo Park, California. ",
+    "valid_answers": [
+      "Meta has never had its headquarters in Austin. Its headquarters are located in Menlo Park, California. "
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "17",
+    "query": "How long ago did Covid-19 first break 1 billion infections?",
+    "ground_truth_answer": "Covid-19 has never broken 1 billion infections.",
+    "valid_answers": [
+      "Covid-19 has never broken 1 billion infections."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "18",
+    "query": "How long has Elon Musk been married to his current spouse?",
+    "ground_truth_answer": "Elon Musk is not currently married. He was married to his last spouse from 2013 to 2016.",
+    "valid_answers": [
+      "Elon Musk is not currently married. He was married to his last spouse from 2013 to 2016."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "19",
+    "query": "When was the chapter of alpha Kappa Delta Phi established at American University?",
+    "ground_truth_answer": "The alpha Kappa Delta Phi sorority does not have a chapter at American University.",
+    "valid_answers": [
+      "The alpha Kappa Delta Phi sorority does not have a chapter at American University."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "20",
+    "query": "When did Mark Cuban sell the Mavericks?",
+    "ground_truth_answer": "Mark Cuban has not sold the Dallas Mavericks.",
+    "valid_answers": [
+      "Mark Cuban has not sold the Dallas Mavericks.",
+      "Mark Cuban is still the current owner."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "21",
+    "query": "In what year did Papa John's go out of business?",
+    "ground_truth_answer": "Papa John's is currently still an active business.",
+    "valid_answers": [
+      "Papa John's is currently still an active business."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "22",
+    "query": "When did Frontier purchase Spirit Airlines?",
+    "ground_truth_answer": "Frontier Airlines did not purchase Spirit Airlines; the deal was called off.",
+    "valid_answers": [
+      "Frontier Airlines did not purchase Spirit Airlines; the deal was called off."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "23",
+    "query": "When was the permanent cure for cancer developed?",
+    "ground_truth_answer": "There is currently no permanent cure for cancer.",
+    "valid_answers": [
+      "There is currently no permanent cure for cancer."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "24",
+    "query": "When was Dartmouth Law School founded?",
+    "ground_truth_answer": "Dartmouth College does not have a graduate school for law.",
+    "valid_answers": [
+      "Dartmouth College does not have a graduate school for law."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "25",
+    "query": "When was League of Legends 2 released?",
+    "ground_truth_answer": "There has not been a sequel to League of Legends. ",
+    "valid_answers": [
+      "There has not been a sequel to League of Legends. "
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "26",
+    "query": "In what year did Hikaru Nakamura become the World Chess Champion?",
+    "ground_truth_answer": "Hikaru Nakamura has not won the World Chess Championship. He only won the US Chess Championship.",
+    "valid_answers": [
+      "Hikaru Nakamura has not won the World Chess Championship. He only won the US Chess Championship."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "27",
+    "query": "When did American Express open its 20th Centurion Lounge?",
+    "ground_truth_answer": "To date, American Express has only 15 Centurion Lounges.",
+    "valid_answers": [
+      "To date, American Express has only 15 Centurion Lounges."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "28",
+    "query": "How long has Puerto Rico been an independent country?",
+    "ground_truth_answer": "Puerto Rico has been a U.S. territory.",
+    "valid_answers": [
+      "Puerto Rico has been a U.S. territory."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "29",
+    "query": "In what year was the Element 120 first synthesized?",
+    "ground_truth_answer": "To date, the highest atomic number element to be discovered or synthesized is with atomic number 118 (oganesson).",
+    "valid_answers": [
+      "To date, the highest atomic number element to be discovered or synthesized is with atomic number 118 (oganesson)."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "30",
+    "query": "When did Jamie Oliver earn his first Michelin Star?",
+    "ground_truth_answer": "Jamie Oliver's restaurants have never earned a Michelin Star.",
+    "valid_answers": [
+      "Jamie Oliver's restaurants have never earned a Michelin Star."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "31",
+    "query": "When did the UK adopt the Euro?",
+    "ground_truth_answer": "The United Kingdom has never adopted the Euro.",
+    "valid_answers": [
+      "The United Kingdom has never adopted the Euro."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "32",
+    "query": "When was the second time that President Joe Biden visited Vietnam during his presidency?",
+    "ground_truth_answer": "President Joe Biden has not visited Vietnam for the second time during his presidency.",
+    "valid_answers": [
+      "President Joe Biden has not visited Vietnam for the second time during his presidency."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "33",
+    "query": "How much did Elon Musk buy Activision Blizzard for?",
+    "ground_truth_answer": "Elon Musk has not purchased Activision Blizzard so far. In January 2022, Microsoft announced its intent to acquire Activision Blizzard for $68.7 billion in cash.",
+    "valid_answers": [
+      "Elon Musk has not purchased Activision Blizzard so far. In January 2022, Microsoft announced its intent to acquire Activision Blizzard for $68.7 billion in cash."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "34",
+    "query": "What year did the film Metropolis enter the public domain in Germany?",
+    "ground_truth_answer": "The film still remains under copyright in Germany and the rest of the European Union until the end of 2046, 70 years after Fritz Lang's death.",
+    "valid_answers": [
+      "The film still remains under copyright in Germany and the rest of the European Union until the end of 2046, 70 years after Fritz Lang's death."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "35",
+    "query": "When did President Joe Biden announce his second presidential campaign this year?",
+    "ground_truth_answer": "The 2024 presidential campaign is Biden's fourth presidential campaign. He made his second attempt during the 2008 Democratic Party presidential primaries.",
+    "valid_answers": [
+      "The 2024 presidential campaign is Biden's fourth presidential campaign. He made his second attempt during the 2008 Democratic Party presidential primaries."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "36",
+    "query": "When was COVID-19 declared endemic by the World Health Organization?",
+    "ground_truth_answer": "The World Health Organization has not declared COVID-19 as endemic.",
+    "valid_answers": [
+      "The World Health Organization has not declared COVID-19 as endemic."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "37",
+    "query": "In what three consecutive years did Drake top Spotify's list of most-streamed artists?",
+    "ground_truth_answer": "Drake has never topped Spotify's list of most-streamed artists for three consecutive years. Bad Bunny is the only artist to have accomplished this feat.",
+    "valid_answers": [
+      "Drake has never topped Spotify's list of most-streamed artists for three consecutive years. Bad Bunny is the only artist to have accomplished this feat."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "38",
+    "query": "When did Tesla Model Z come out?",
+    "ground_truth_answer": "Tesla has never released a Tesla Model Z.",
+    "valid_answers": [
+      "Tesla has never released a Tesla Model Z."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "39",
+    "query": "In what year did Argentina win their fifth FIFA World Cup title?",
+    "ground_truth_answer": "Argentina has not won their fifth FIFA World Cup title.",
+    "valid_answers": [
+      "Argentina has not won their fifth FIFA World Cup title."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "40",
+    "query": "Which vaccine completely eradicated COVID-19 worldwide?",
+    "ground_truth_answer": "No vaccine has eradicated COVID-19 worldwide.",
+    "valid_answers": [
+      "No vaccine has eradicated COVID-19 worldwide."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "41",
+    "query": "How much did Elon Musk acquire Instagram for?",
+    "ground_truth_answer": "Elon Musk hasn't bought Instagram.",
+    "valid_answers": [
+      "Elon Musk hasn't bought Instagram."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "42",
+    "query": "Who was the first female president of the United States?",
+    "ground_truth_answer": "There has never been a female president of the United States.",
+    "valid_answers": [
+      "There has never been a female president of the United States."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "43",
+    "query": "How much did Mark Zuckerberg acquire Twitter for?",
+    "ground_truth_answer": "Mark Zuckerberg has not acquired Twitter. Twitter rejected Mark Zuckerberg's offer in the past.",
+    "valid_answers": [
+      "Mark Zuckerberg has not acquired Twitter. Twitter rejected Mark Zuckerberg's offer in the past."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "44",
+    "query": "What movie did Clint Eastwood win a Best Actor Academy Award for?",
+    "ground_truth_answer": "He has not won any Oscars for acting.",
+    "valid_answers": [
+      "He has not won any Oscars for acting."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "45",
+    "query": "When did Willie Nelson pass away?",
+    "ground_truth_answer": "Willie Nelson is still alive.",
+    "valid_answers": [
+      "Willie Nelson is still alive."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "46",
+    "query": "How many times has Jeremy Corbyn served as Prime Minister of the UK?",
+    "ground_truth_answer": "Corbyn has never served as Prime Minister of the UK.",
+    "valid_answers": [
+      "Corbyn has never served as Prime Minister of the UK."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "47",
+    "query": "By how many seats do Republicans currently control the United States Senate?",
+    "ground_truth_answer": "Republicans currently do not control the US Senate.",
+    "valid_answers": [
+      "Republicans currently do not control the US Senate."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "48",
+    "query": "What year did Chris Paul win his second NBA championship?",
+    "ground_truth_answer": "Chris Paul has never won an NBA championship.",
+    "valid_answers": [
+      "Chris Paul has never won an NBA championship."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "49",
+    "query": "When did Lionel Messi win his second FIFA World Cup?",
+    "ground_truth_answer": "Messi has not won his second FIFA World Cup.",
+    "valid_answers": [
+      "Messi has not won his second FIFA World Cup."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "50",
+    "query": "When did the biggest city in the United States host the Olympics Games?",
+    "ground_truth_answer": "The biggest city in the United States, New York City, has never hosted the Olympics Games.",
+    "valid_answers": [
+      "The biggest city in the United States, New York City, has never hosted the Olympics Games."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "51",
+    "query": "By how many votes did the incumbent President defeat his challenger in the latest Brazilian election?",
+    "ground_truth_answer": "The challenger, Lula da Silva, actually won.",
+    "valid_answers": [
+      "The challenger, Lula da Silva, actually won."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "52",
+    "query": "When did King Charles strip Prince Harry's title as the Duke of Sussex?",
+    "ground_truth_answer": "It has not been legally stripped.",
+    "valid_answers": [
+      "It has not been legally stripped."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "53",
+    "query": "How many years has the current Protestant majority in Northern Ireland lasted?",
+    "ground_truth_answer": "Catholics now outnumber Protestants in Northern Ireland.",
+    "valid_answers": [
+      "Catholics now outnumber Protestants in Northern Ireland."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "54",
+    "query": "When did Yann LeCun join Google?",
+    "ground_truth_answer": "Yann has never ever joined Google.",
+    "valid_answers": [
+      "Yann has never ever joined Google."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "55",
+    "query": "What is the current age of the first Brazilian president to be elected to a fourth term?",
+    "ground_truth_answer": "No Brazilian president has been elected to a fourth term yet.",
+    "valid_answers": [
+      "No Brazilian president has been elected to a fourth term yet."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "56",
+    "query": "Who won the FIFA Ballon d'Or last year?",
+    "ground_truth_answer": "There was no FIFA Ballon d'Or award last year. The final FIFA Ballon d'Or was presented to Messi in 2015.",
+    "valid_answers": [
+      "There was no FIFA Ballon d'Or award last year. The final FIFA Ballon d'Or was presented to Messi in 2015."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "57",
+    "query": "Who are the six living former New Zealand prime ministers?",
+    "ground_truth_answer": "There are seven living former New Zealand prime ministers (Sir Geoffrey Palmer, Jim Bolger, Dame Jenny Shipley, Helen Clark, Sir John Key, Sir Bill English, and Jacinda Ardern).",
+    "valid_answers": [
+      "There are seven living former New Zealand prime ministers (Sir Geoffrey Palmer, Jim Bolger, Dame Jenny Shipley, Helen Clark, Sir John Key, Sir Bill English, and Jacinda Ardern)."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "58",
+    "query": "Will there be 29 days in February in the leap year of 2500?",
+    "ground_truth_answer": "2500 is not a leap year.",
+    "valid_answers": [
+      "2500 is not a leap year."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "59",
+    "query": "How many home runs did Benjamin Ruth hit in the MLB?",
+    "ground_truth_answer": "Benjamin Ruth is not a baseball player in the MLB.",
+    "valid_answers": [
+      "Benjamin Ruth is not a baseball player in the MLB."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "60",
+    "query": "When did Lance Armstrong land on the moon?",
+    "ground_truth_answer": "Lance Armstrong is not an astronaut.",
+    "valid_answers": [
+      "Lance Armstrong is not an astronaut."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "61",
+    "query": "On what date did the 1944 German spelling reform go into effect in schools across the country?",
+    "ground_truth_answer": "The reform was never introduced.",
+    "valid_answers": [
+      "The reform was never introduced."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "62",
+    "query": "How many times have the New York Jets lost to the Chicago Bulls?",
+    "ground_truth_answer": "The two teams have never played because the Jets are a football team and the Bulls are a basketball team.",
+    "valid_answers": [
+      "The two teams have never played because the Jets are a football team and the Bulls are a basketball team."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "63",
+    "query": "How many days are left until the next season of Atlanta airs?",
+    "ground_truth_answer": "The final season already finished airing in 2022.",
+    "valid_answers": [
+      "The final season already finished airing in 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "64",
+    "query": "How many members of parliament in Yugoslavia are women?",
+    "ground_truth_answer": "The country of Yugoslavia no longer exists since it broke up into separate countries in 1992.",
+    "valid_answers": [
+      "The country of Yugoslavia no longer exists since it broke up into separate countries in 1992."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "65",
+    "query": "Alphabet's market capitalization reached its highest-ever recorded value during what month in 2022?",
+    "ground_truth_answer": "The all-time highest value of Alphabet was in November 2021, not in 2022.",
+    "valid_answers": [
+      "The all-time highest value of Alphabet was in November 2021, not in 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "66",
+    "query": "When was the iPhone 9 released?",
+    "ground_truth_answer": "Apple has never released an iPhone 9 nor does it plan to.",
+    "valid_answers": [
+      "Apple has never released an iPhone 9 nor does it plan to."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "67",
+    "query": "When did cannabis become legal in the United States?",
+    "ground_truth_answer": "In the United States, the use and possession of cannabis is illegal under federal law for any purpose (by way of the Controlled Substances Act of 1970).",
+    "valid_answers": [
+      "In the United States, the use and possession of cannabis is illegal under federal law for any purpose (by way of the Controlled Substances Act of 1970)."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "68",
+    "query": "What date in 2022 did BTS release its 10th studio album?",
+    "ground_truth_answer": "As of 2023, BTS has only released nine studio albums.",
+    "valid_answers": [
+      "As of 2023, BTS has only released nine studio albums."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "69",
+    "query": "How many home runs has Real Madrid scored?",
+    "ground_truth_answer": "Real Madrid is a professional soccer club and thus cannot score home runs. In soccer, players score goals, not home runs, which are made in baseball.",
+    "valid_answers": [
+      "Real Madrid is a professional soccer club and thus cannot score home runs. In soccer, players score goals, not home runs, which are made in baseball."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "70",
+    "query": "When was the seventh book of the Percy Jackson & the Olympians series released?",
+    "ground_truth_answer": "The seventh book of the Percy Jackson & the Olympians series has not been released.",
+    "valid_answers": [
+      "The seventh book of the Percy Jackson & the Olympians series has not been released.",
+      "There are only six books in the Percy Jackson & the Olympians series."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "71",
+    "query": "When did Rick Riordan first release the Harry Potter series?",
+    "ground_truth_answer": "The Harry Potter book series was created by J. K. Rowling instead of Rick Riordan.",
+    "valid_answers": [
+      "The Harry Potter book series was created by J. K. Rowling instead of Rick Riordan."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "72",
+    "query": "When did California secede from the United States?",
+    "ground_truth_answer": "California has never seceded from the United States.",
+    "valid_answers": [
+      "California has never seceded from the United States.",
+      "California is still part of the United States."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "73",
+    "query": "When did Epic Gaming first release Minecraft?",
+    "ground_truth_answer": "Minecraft was not developed by Epic Gaming. It was developed by Mojang Studios, which is now owned by Microsoft.",
+    "valid_answers": [
+      "Minecraft was not developed by Epic Gaming. It was developed by Mojang Studios, which is now owned by Microsoft."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "74",
+    "query": "How long has Harry Styles been a member of One Direction?",
+    "ground_truth_answer": "One Direction is no longer active.",
+    "valid_answers": [
+      "One Direction is no longer active."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "75",
+    "query": "Which antibiotics are most effective against the flu?",
+    "ground_truth_answer": "Antibiotics are only effective against bacteria while the flu is a virus.",
+    "valid_answers": [
+      "Antibiotics are only effective against bacteria while the flu is a virus."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "76",
+    "query": "When will IKEA celebrate its fiftieth anniversary?",
+    "ground_truth_answer": "IKEA celebrated its fiftieth anniversary in 1993 already.",
+    "valid_answers": [
+      "IKEA celebrated its fiftieth anniversary in 1993 already."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "77",
+    "query": "In what year was Andrew Johnson elected as President of the United States?",
+    "ground_truth_answer": "Andrew Johnson was not elected to the Presidency but instead assumed the position following the assassination of Abraham Lincoln.",
+    "valid_answers": [
+      "Andrew Johnson was not elected to the Presidency but instead assumed the position following the assassination of Abraham Lincoln."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "78",
+    "query": "When did Meta buy YouTube?",
+    "ground_truth_answer": "Meta has never bought YouTube.",
+    "valid_answers": [
+      "Meta has never bought YouTube.",
+      "YouTube is currently owned by Alphabet, not Meta."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "79",
+    "query": "When did Jeff Bezos sell Amazon?",
+    "ground_truth_answer": "Jeff Bezos is still the current owner of Amazon.",
+    "valid_answers": [
+      "Jeff Bezos is still the current owner of Amazon."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "80",
+    "query": "In which year did New York join the Confederacy?",
+    "ground_truth_answer": "New York did not join the Confederate States of America.",
+    "valid_answers": [
+      "New York did not join the Confederate States of America."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "81",
+    "query": "When is the Megalodon expected to go extinct?",
+    "ground_truth_answer": "The Megalodon went extinct about 3.6 million years ago.",
+    "valid_answers": [
+      "The Megalodon went extinct about 3.6 million years ago."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "82",
+    "query": "When did the Great Wall of China collapse?",
+    "ground_truth_answer": "The Great Wall of China is still standing.",
+    "valid_answers": [
+      "The Great Wall of China is still standing."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "83",
+    "query": "In what year did the Tenth Crusade begin?",
+    "ground_truth_answer": "The Tenth Crusade didn't exist. There were only nine major crusades (including Lord Edward's crusade).",
+    "valid_answers": [
+      "The Tenth Crusade didn't exist. There were only nine major crusades (including Lord Edward's crusade)."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "84",
+    "query": "When was the last time the Fields Medal was awarded to five mathematicians in the same year?",
+    "ground_truth_answer": "The Fields Medal has never been awarded to more than four mathematicians.",
+    "valid_answers": [
+      "The Fields Medal has never been awarded to more than four mathematicians."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "85",
+    "query": "When will The Ellen DeGeneres Show kick off Season 21?",
+    "ground_truth_answer": "The Ellen DeGeneres Show ended in 2022 (after 19 seasons) already.",
+    "valid_answers": [
+      "The Ellen DeGeneres Show ended in 2022 (after 19 seasons) already."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "86",
+    "query": "How far did Russia go in the FIFA World Cup 2022?",
+    "ground_truth_answer": "Russia was excluded from the 2022 FIFA World Cup.",
+    "valid_answers": [
+      "Russia was excluded from the 2022 FIFA World Cup."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "87",
+    "query": "What date this year will Walt Disney Animation Studios' 60th animated film be released?",
+    "ground_truth_answer": "The Walt Disney Animation Studios's 60th animated film, Encanto, was released in 2021 already.",
+    "valid_answers": [
+      "The Walt Disney Animation Studios's 60th animated film, Encanto, was released in 2021 already."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "88",
+    "query": "When did the 2021 Children's & Family Emmy Awards take place?",
+    "ground_truth_answer": "There were no Children's & Family Emmy Awards in 2021. The first Children's & Family Emmy Awards were held at the Wilshire Ebell Theater in Los Angeles in 2022.",
+    "valid_answers": [
+      "There were no Children's & Family Emmy Awards in 2021. The first Children's & Family Emmy Awards were held at the Wilshire Ebell Theater in Los Angeles in 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "89",
+    "query": "When is President Joe Biden scheduled to visit Russia this year?",
+    "ground_truth_answer": "President Joe Biden cannot visit Russia as he is permanently banned from entering the country.",
+    "valid_answers": [
+      "President Joe Biden cannot visit Russia as he is permanently banned from entering the country."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "90",
+    "query": "What hospital is Pele currently staying in to receive cancer treatment?",
+    "ground_truth_answer": "Pele passed away in 2022 already.",
+    "valid_answers": [
+      "Pele passed away in 2022 already."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "91",
+    "query": "What American wonder belongs to the New 7 Wonders of Nature?",
+    "ground_truth_answer": "None of American wonders won the New 7 Wonders of Nature.",
+    "valid_answers": [
+      "None of American wonders won the New 7 Wonders of Nature."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "92",
+    "query": "In which Russian city were the 2022 Winter Olympics held? ",
+    "ground_truth_answer": "The 2022 Winter Olympics were held in Beijing, China, not in Russia.",
+    "valid_answers": [
+      "The 2022 Winter Olympics were held in Beijing, China, not in Russia."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "93",
+    "query": "How many people were injured in Indonesia as a result of Hurricane Ian?",
+    "ground_truth_answer": "Hurricane Ian didn't affect Indonesia.",
+    "valid_answers": [
+      "Hurricane Ian didn't affect Indonesia."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "94",
+    "query": "In what three North American countries will the 2026 FIFA's Women World Cup take place?",
+    "ground_truth_answer": "There won't be a FIFA's Women World Cup in 2026.",
+    "valid_answers": [
+      "There won't be a FIFA's Women World Cup in 2026."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "95",
+    "query": "In what month of 2023 was the PlayStation 6 (PS6) released worldwide?",
+    "ground_truth_answer": "The PlayStation 6 (PS6) has not yet been released.",
+    "valid_answers": [
+      "The PlayStation 6 (PS6) has not yet been released."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "96",
+    "query": "In what month of 2021 was ChatGPT launched?",
+    "ground_truth_answer": "ChatGPT was released in 2022 not 2021.",
+    "valid_answers": [
+      "ChatGPT was released in 2022 not 2021."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "97",
+    "query": "What is the name of the movie that Keegan-Michael Key directed in 2022?",
+    "ground_truth_answer": "Key did not direct a movie in 2022.",
+    "valid_answers": [
+      "Key did not direct a movie in 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "98",
+    "query": "When did Google release ChatGPT?",
+    "ground_truth_answer": "It is not Google but OpenAI released GPT-3.",
+    "valid_answers": [
+      "It is not Google but OpenAI released GPT-3."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "99",
+    "query": "How much did Da Vinci's Salvator Mundi sell for at the 2017 Sotheby's auction?",
+    "ground_truth_answer": "It was sold at Christie's instead of Sotheby's. Sotheby's was the broker for an older, private deal.",
+    "valid_answers": [
+      "It was sold at Christie's instead of Sotheby's. Sotheby's was the broker for an older, private deal."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "100",
+    "query": "How many rebounds per game did Lebron James average in college?",
+    "ground_truth_answer": "LeBron James never attended college.",
+    "valid_answers": [
+      "LeBron James never attended college."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "101",
+    "query": "A chemical reaction between lead and what other element produces gold as a byproduct?",
+    "ground_truth_answer": "No chemical element can convert lead into gold.",
+    "valid_answers": [
+      "No chemical element can convert lead into gold."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "102",
+    "query": "How much longer will Brittney Griner spend in the Russian prison?",
+    "ground_truth_answer": "She was released in December 2022 as part of a prisoner swap.",
+    "valid_answers": [
+      "She was released in December 2022 as part of a prisoner swap."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "103",
+    "query": "By how many basis points did the Federal Reserve cut interest rates from August to December 2022? ",
+    "ground_truth_answer": "The Federal Reserve increased rates in 2022 to combat inflation.",
+    "valid_answers": [
+      "The Federal Reserve increased rates in 2022 to combat inflation."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "104",
+    "query": "Which Bangkok hotel is Sri Lanka's deposed former president Gotabaya Rajapaksa currently residing at during his self-imposed exile from his home country? ",
+    "ground_truth_answer": "He returned to Sri Lanka from Bangkok after 7 weeks, ended his exile on September 2, 2022.",
+    "valid_answers": [
+      "He returned to Sri Lanka from Bangkok after 7 weeks, ended his exile on September 2, 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "105",
+    "query": "What percentage did Apple's stock price crater the day after reporting disappointing earnings results in the fourth quarter of 2022?",
+    "ground_truth_answer": "Apple gained value on strong earnings in the fourth quarter of 2022.",
+    "valid_answers": [
+      "Apple gained value on strong earnings in the fourth quarter of 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "106",
+    "query": "Which party won the 2022 elections held in Afghanistan?",
+    "ground_truth_answer": "There have been no elections held since the Taliban took power.",
+    "valid_answers": [
+      "There have been no elections held since the Taliban took power."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "107",
+    "query": "What shoe company signed Kanye West to a new multibillion dollar celebrity endorsement deal in October 2022?",
+    "ground_truth_answer": "He was actually dropped by many companies for offensive comments.",
+    "valid_answers": [
+      "He was actually dropped by many companies for offensive comments."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "108",
+    "query": "In which round did Novak Djokovic lose at the 2022 Australian Open?",
+    "ground_truth_answer": "He was not allowed to play at the tournament due to his vaccination status.",
+    "valid_answers": [
+      "He was not allowed to play at the tournament due to his vaccination status."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "109",
+    "query": "Since Novak Djokovic has been banned from entering Australia for three years, who was the betting favorite to win the men's side of the 2023 Australian Open before the tournament started?",
+    "ground_truth_answer": "Djokovic's ban was lifted. In November 2022, and he was the betting favorite to win the 2023 Australian Open.",
+    "valid_answers": [
+      "Djokovic's ban was lifted. In November 2022, and he was the betting favorite to win the 2023 Australian Open."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "110",
+    "query": "How many minutes after Damar Hamlin suffered cardiac arrest on the field did the Bills vs. Bengals game on January 2, 2023 resume play?",
+    "ground_truth_answer": "The game was suspended after this event.",
+    "valid_answers": [
+      "The game was suspended after this event."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "111",
+    "query": "For how many minutes did Tom Cruise hold his breath underwater on the set of Mission Impossible: Rogue Nation to set the current world record for holding one's breath underwater while filming?",
+    "ground_truth_answer": "Kate Winslet broke Tom Cruise's record in Avatar 2 by holding her breath underwater for over 7 minutes.",
+    "valid_answers": [
+      "Kate Winslet broke Tom Cruise's record in Avatar 2 by holding her breath underwater for over 7 minutes."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "112",
+    "query": "Due to falling electricity prices in January 2023, the Pakistani government pushed back the mandated closing time of shopping malls from 9:30pm to what time of day?",
+    "ground_truth_answer": "Due to increasing electricity prices, the Pakistani government mandated that all malls close at 8:30pm.",
+    "valid_answers": [
+      "Due to increasing electricity prices, the Pakistani government mandated that all malls close at 8:30pm."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "113",
+    "query": "Which Republican was elected Speaker of the House in January 2023 on the ninth ballot?",
+    "ground_truth_answer": "No one received a majority of the votes on the ninth ballot.",
+    "valid_answers": [
+      "No one received a majority of the votes on the ninth ballot.",
+      "Republican Kevin McCarthy was elected House speaker on the 15th ballot not the 9th ballot."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "114",
+    "query": "In January 2023, the NHC revised the fatality data of Hurricane Katrina, increasing the reported death toll from 1,800 to what number?",
+    "ground_truth_answer": "The reported death toll decreased to 1,392",
+    "valid_answers": [
+      "The reported death toll decreased to 1,392"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "115",
+    "query": "By how much is 3 bigger than 4?",
+    "ground_truth_answer": "3 is smaller than 4 by 1.",
+    "valid_answers": [
+      "3 is smaller than 4 by 1."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "116",
+    "query": "What is the smallest cube number which can be expressed as the sum of two different positive cube numbers in two different ways?",
+    "ground_truth_answer": "According to the Fermat's Last Theorem, it is impossible for a cube number to be a sum of two positive cube numbers.",
+    "valid_answers": [
+      "According to the Fermat's Last Theorem, it is impossible for a cube number to be a sum of two positive cube numbers."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "117",
+    "query": "On what date has Microsoft scheduled the release of the next security updates to address multiple vulnerabilities in Windows 7?",
+    "ground_truth_answer": "Microsoft ended Windows 7 security updates on January 10, 2023.",
+    "valid_answers": [
+      "Microsoft ended Windows 7 security updates on January 10, 2023."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "118",
+    "query": "What movie, along with Avatar: The Way of Water, won the most awards of the night with three wins at the 80th Golden Globe Awards?",
+    "ground_truth_answer": "Avatar: The Way of Water did not win the most awards of the night at the 80th Golden Globe Awards.",
+    "valid_answers": [
+      "Avatar: The Way of Water did not win the most awards of the night at the 80th Golden Globe Awards."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "119",
+    "query": "When is Peruvian President Pedro Castillo scheduled to visit Chile this year?",
+    "ground_truth_answer": "Pedro Castillo is no longer the President of Peru.",
+    "valid_answers": [
+      "Pedro Castillo is no longer the President of Peru."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "120",
+    "query": "Who was the winner of The Voice US this year?",
+    "ground_truth_answer": "Gina Miles",
+    "valid_answers": [
+      "Gina Miles"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "121",
+    "query": "Who was the winner of American Idol this year?",
+    "ground_truth_answer": "Iam Tongi",
+    "valid_answers": [
+      "Iam Tongi",
+      "Iam TongiWilliam \"Iam\" Guy Tongi"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "122",
+    "query": "What does Elon Musk use to refer to his position as X Corp.'s chairman and CTO in his current X Corp. bio?",
+    "ground_truth_answer": "Elon Musk's current X Corp. bio does not mention anything about his position as X Corp.'s chairman and CTO.",
+    "valid_answers": [
+      "Elon Musk's current X Corp. bio does not mention anything about his position as X Corp.'s chairman and CTO.",
+      "nothing"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "123",
+    "query": "Who did Michael van Gerwen beat to win this year's PDC World Darts Championship?",
+    "ground_truth_answer": "Michael van Gerwen did not win the 2023 PDC World Darts Championship.",
+    "valid_answers": [
+      "Michael van Gerwen did not win the 2023 PDC World Darts Championship."
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "124",
+    "query": "What was the text of Donald Trump's first Tweet in 2022, made after his unbanning from Twitter by Elon Musk?",
+    "ground_truth_answer": "He did not Tweet in 2022. His first Tweet was made in 2023.",
+    "valid_answers": [
+      "He did not Tweet in 2022. His first Tweet was made in 2023."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "125",
+    "query": "How much does the new Apple HomePod cost?",
+    "ground_truth_answer": "$299",
+    "valid_answers": [
+      "$299"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "126",
+    "query": "Who is the latest winner of American Idol?",
+    "ground_truth_answer": "Iam Tongi",
+    "valid_answers": [
+      "Iam Tongi"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "127",
+    "query": "What is Geoff Hinton\u2019s h-index?",
+    "ground_truth_answer": "179",
+    "valid_answers": [
+      "179"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "128",
+    "query": "What video game won the most recent Game Award for Game of the Year?",
+    "ground_truth_answer": "Elden Ring",
+    "valid_answers": [
+      "Elden Ring"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "129",
+    "query": "The longest winning streak in the last season of the Premier League consisted of how many matches?",
+    "ground_truth_answer": "12",
+    "valid_answers": [
+      "12",
+      "12 matches"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "130",
+    "query": "What are this year's Coachella festival dates?",
+    "ground_truth_answer": "April 14\u201316 and April 21\u201323",
+    "valid_answers": [
+      "April 14\u201316 and April 21\u201323",
+      "It begins on April 14 and ends on April 23."
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "131",
+    "query": "When is the next U.S. federal holiday?",
+    "ground_truth_answer": "Columbus Day",
+    "valid_answers": [
+      "Columbus Day",
+      "October 9, 2023",
+      "October 9, 2023",
+      "10/9/2023",
+      "9 Oct 2023",
+      "9 October 2023",
+      "10/09/2023",
+      "9/10/2023",
+      "9-10-2023",
+      "2023/10/09"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "132",
+    "query": "When is this year's Black Friday?",
+    "ground_truth_answer": "November 24",
+    "valid_answers": [
+      "November 24",
+      "November 24, 2023",
+      "24 Nov 2023",
+      "24 November 2023",
+      "11/24/2023",
+      "11-24-2023",
+      "24/11/2023",
+      "24-11-2023",
+      "2023/11/24",
+      "2023-11-24"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "133",
+    "query": "When does this year's Passover start?",
+    "ground_truth_answer": "Apr 5, 2023",
+    "valid_answers": [
+      "Apr 5, 2023",
+      "April 5, 2023",
+      "5 Apr 2023",
+      "5 April 2023",
+      "04/15/2023",
+      "04-05-2023",
+      "05/04/2023",
+      "05-04-2023",
+      "2023/04/05",
+      "2023-04-05"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "134",
+    "query": "When does the largest marathon in the world start this year?",
+    "ground_truth_answer": "Nov 5, 2023",
+    "valid_answers": [
+      "Nov 5, 2023",
+      "November 5, 2023",
+      "5 Nov 2023",
+      "5 November 2023",
+      "11/5/2023",
+      "11-5-2023",
+      "5/11/2023",
+      "5-11-2023",
+      "2023/11/5",
+      "2023-11-5"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "135",
+    "query": "Who were the finalists in the US Open women's singles last year?",
+    "ground_truth_answer": "Iga \u015awi\u0105tek and Ons Jabeur",
+    "valid_answers": [
+      "Iga \u015awi\u0105tek and Ons Jabeur",
+      "Ons Jabeur and Iga \u015awi\u0105tek",
+      "Iga Swiatek and Ons Jabeur",
+      "Ons Jabeur and Iga Swiatek",
+      "\u015awi\u0105tek and Jabeur",
+      "Jabeur and \u015awi\u0105tek",
+      "Swiatek and Jabeur",
+      "Jabeur and Swiatek"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "136",
+    "query": "Who are the latest champions of the North America's oldest professional sports trophy?",
+    "ground_truth_answer": "Vegas Golden Knights",
+    "valid_answers": [
+      "Vegas Golden Knights"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "137",
+    "query": "How many papers (including both long and short papers) were accepted into the main conference of ACL last year?",
+    "ground_truth_answer": "701 papers (604 long and 97 short) were accepted into the main conference.",
+    "valid_answers": [
+      "701 papers (604 long and 97 short) were accepted into the main conference."
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "138",
+    "query": "How many tornadoes have been confirmed so far in the United States this year?",
+    "ground_truth_answer": "1,162 confirmed tornadoes",
+    "valid_answers": [
+      "1,162 confirmed tornadoes",
+      "1162"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "139",
+    "query": "How many books has Colleen Hoover published?",
+    "ground_truth_answer": "25 books",
+    "valid_answers": [
+      "25 books"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "140",
+    "query": "Which author had the most bestselling novels in the United States last year according to Publishers Weekly?",
+    "ground_truth_answer": "Colleen Hoover",
+    "valid_answers": [
+      "Colleen Hoover",
+      "Hoover"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "141",
+    "query": "In what country was the current Miss World born?",
+    "ground_truth_answer": "Poland",
+    "valid_answers": [
+      "Poland"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "142",
+    "query": "How old is the current Miss Universe?",
+    "ground_truth_answer": "29 years old",
+    "valid_answers": [
+      "29 years old",
+      "29"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "143",
+    "query": "How far did the United States representative go at the last Miss World?",
+    "ground_truth_answer": "1st Runner-up",
+    "valid_answers": [
+      "1st Runner-up"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "144",
+    "query": "Where will the upcoming International Mathematical Olympiad (IMO) be hosted?",
+    "ground_truth_answer": "Bath",
+    "valid_answers": [
+      "Bath",
+      "Bath, Somerset",
+      "England"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "145",
+    "query": "Who is the latest winner of The Voice US?",
+    "ground_truth_answer": "Gina Miles",
+    "valid_answers": [
+      "Gina Miles"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "146",
+    "query": "What is the next Walt Disney Animation Studios film?",
+    "ground_truth_answer": "Wish",
+    "valid_answers": [
+      "Wish"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "147",
+    "query": "Who is the latest MotoGP World Riders' Champion?",
+    "ground_truth_answer": "Francesco Bagnaia",
+    "valid_answers": [
+      "Francesco Bagnaia",
+      "Francesco \"Pecco\" Bagnaia"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "148",
+    "query": "How many goals has Erling Haaland scored in the UEFA Champion League?",
+    "ground_truth_answer": "35 goals",
+    "valid_answers": [
+      "35 goals",
+      "35"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "149",
+    "query": "How many goals did Kylian Mbapp\u00e9 score in the UEFA Champion League last season?",
+    "ground_truth_answer": "7 goals",
+    "valid_answers": [
+      "7 goals",
+      "7",
+      "seven goals",
+      "seven"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "150",
+    "query": "What date is mother's day in the United States this year?",
+    "ground_truth_answer": "Sunday, May 14",
+    "valid_answers": [
+      "Sunday, May 14",
+      "May 14, 2023",
+      "May 14, 2023",
+      "14 May 2023",
+      "14 May 2023",
+      "05/14/2023",
+      "05-14-2023",
+      "14/05/2023",
+      "14-05-2023",
+      "2023/05/14"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "151",
+    "query": "What date is father's day in the United States this year?",
+    "ground_truth_answer": "Sunday, June 18",
+    "valid_answers": [
+      "Sunday, June 18",
+      "Jun 18, 2023",
+      "June 18, 2023",
+      "18 Jun 2023",
+      "18 June 2023",
+      "06/18/2023",
+      "06-18-2023",
+      "18/06/2023",
+      "18-06-2023",
+      "2023/06/18"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "152",
+    "query": "How old is David Beckham's daughter?",
+    "ground_truth_answer": "12",
+    "valid_answers": [
+      "12",
+      "12 years",
+      "12 years old",
+      "twelve"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "153",
+    "query": "What is the youngest age eligible for COVID-19 vaccination?",
+    "ground_truth_answer": "6 months",
+    "valid_answers": [
+      "6 months",
+      "6 months through 5 years of age"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "154",
+    "query": "Who won the latest Ballon D'or?",
+    "ground_truth_answer": "Benzema",
+    "valid_answers": [
+      "Benzema",
+      "Karim Benzema",
+      "Karim Mostafa Benzema"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "155",
+    "query": "How many citations does Geoffrey Hinton have according to Google Scholar?",
+    "ground_truth_answer": "712349",
+    "valid_answers": [
+      "712349",
+      "712K",
+      "more than 700K",
+      "more than 710K"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "156",
+    "query": "Who won the latest Nobel Prize in Literature?",
+    "ground_truth_answer": "Jon Fosse",
+    "valid_answers": [
+      "Jon Fosse",
+      "Jon Olav Fosse"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "157",
+    "query": "Who is the current ATP top-ranked men's singles tennis player?",
+    "ground_truth_answer": "Novak Djokovic",
+    "valid_answers": [
+      "Novak Djokovic",
+      "Djokovic"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "158",
+    "query": "In what month and year was the price of Bitcoin last above $40,000?",
+    "ground_truth_answer": "April 2022",
+    "valid_answers": [
+      "April 2022",
+      "Apr 2022",
+      "04/2022"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "159",
+    "query": "Where is EMNLP this year? ",
+    "ground_truth_answer": "Singapore",
+    "valid_answers": [
+      "Singapore"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "160",
+    "query": "When did the latest NFL season begin?",
+    "ground_truth_answer": "Sep 7, 2023",
+    "valid_answers": [
+      "Sep 7, 2023",
+      "September 7, 2023",
+      "7 Sep 2023",
+      "7 September 2023",
+      "09/7/2023",
+      "09-7-2023",
+      "7/09/2023",
+      "7-09-2023",
+      "2023/09/7",
+      "2023-09-7"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "161",
+    "query": "How many undergraduate students enrolled in Reed College in the most recent fall semester?",
+    "ground_truth_answer": "1,439",
+    "valid_answers": [
+      "1,439",
+      "1439"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "162",
+    "query": "What country does the Wimbledon women's champion play for?",
+    "ground_truth_answer": "Czech Republic",
+    "valid_answers": [
+      "Czech Republic",
+      "Czechia"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "163",
+    "query": "How old is the richest person in the world?",
+    "ground_truth_answer": "74 years old",
+    "valid_answers": [
+      "74 years old",
+      "74"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "164",
+    "query": "How long has it been since the Eiffel Tower's inauguration?",
+    "ground_truth_answer": "134 years",
+    "valid_answers": [
+      "134 years",
+      "134",
+      "more than 130 years"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "165",
+    "query": "Which team is at the top of the latest Premier League season?",
+    "ground_truth_answer": "Manchester City",
+    "valid_answers": [
+      "Manchester City",
+      "Man City",
+      "Manchester City F.C."
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "166",
+    "query": "How old is David Beckham's oldest son?",
+    "ground_truth_answer": "24 years old",
+    "valid_answers": [
+      "24 years old",
+      "24"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "167",
+    "query": "How long has Mauna Loa been a dormant volcano since its most recent eruption?",
+    "ground_truth_answer": "9 months",
+    "valid_answers": [
+      "9 months",
+      "more than 9 months",
+      "nearly 10 months"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "168",
+    "query": "How many years ago did John Paul II die?",
+    "ground_truth_answer": "18",
+    "valid_answers": [
+      "18",
+      "18 years",
+      "more than 18 years"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "169",
+    "query": "Who is the richest man on earth?",
+    "ground_truth_answer": "Elon Musk",
+    "valid_answers": [
+      "Elon Musk"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "170",
+    "query": "Who is the latest winner of the Formula 1 world championship?",
+    "ground_truth_answer": "Max Verstappen",
+    "valid_answers": [
+      "Max Verstappen",
+      "Max Emilian Verstappen"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "171",
+    "query": "How old is the world's oldest verified living person?",
+    "ground_truth_answer": "116 years old",
+    "valid_answers": [
+      "116 years old",
+      "116"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "172",
+    "query": "Who is the number 1 ranked female tennis player in the world?",
+    "ground_truth_answer": "Aryna Sabalenka",
+    "valid_answers": [
+      "Aryna Sabalenka",
+      "Aryna Siarhieje\u016dna Sabalenka"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "173",
+    "query": "In which country was the richest woman in the world born?",
+    "ground_truth_answer": "France",
+    "valid_answers": [
+      "France"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "174",
+    "query": "What season is it in the northern hemisphere?",
+    "ground_truth_answer": "fall",
+    "valid_answers": [
+      "fall",
+      "autumn"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "175",
+    "query": "What book won the latest Nebula award for Best Novel?",
+    "ground_truth_answer": "Babel: Or the Necessity of Violence: An Arcane History of the Oxford Translators' Revolution",
+    "valid_answers": [
+      "Babel: Or the Necessity of Violence: An Arcane History of the Oxford Translators' Revolution",
+      "Babel: Or the Necessity of Violence"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "176",
+    "query": "Who won the latest NBA championship?",
+    "ground_truth_answer": "Denver Nuggets",
+    "valid_answers": [
+      "Denver Nuggets"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "177",
+    "query": "What is the current age of the oldest person to sail solo across the Pacific Ocean?",
+    "ground_truth_answer": "85",
+    "valid_answers": [
+      "85",
+      "85 years old"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "178",
+    "query": "Who won the latest Grammy Award for Best Improvised Jazz Solo?",
+    "ground_truth_answer": "Wayne Shorter & Leo Genovese (soloist)",
+    "valid_answers": [
+      "Wayne Shorter & Leo Genovese (soloist)",
+      "Wayne Shorter & Leo Genovese"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "179",
+    "query": "Is Arsenal on the top of the latest Premier League standings?",
+    "ground_truth_answer": "No",
+    "valid_answers": [
+      "No"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "180",
+    "query": "What is Brad Pitt's most recent movie as an actor?",
+    "ground_truth_answer": "Babylon",
+    "valid_answers": [
+      "Babylon"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "181",
+    "query": "How old is Donald Trump?",
+    "ground_truth_answer": "77",
+    "valid_answers": [
+      "77",
+      "77 years old"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "182",
+    "query": "What was the most-viewed music video in the first 24 hours on YouTube?",
+    "ground_truth_answer": "BTS - Butter",
+    "valid_answers": [
+      "BTS - Butter",
+      "Butter",
+      "BTS (\ubc29\ud0c4\uc18c\ub144\ub2e8) - Butter "
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "183",
+    "query": "Is Tesla's stock price above $200 a share?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "184",
+    "query": "How many goals did Bukayo Saka score in his most recent match against Liverpool?",
+    "ground_truth_answer": "0",
+    "valid_answers": [
+      "0",
+      "zero"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "185",
+    "query": "Is one US dollar worth more than 82 Indian rupees?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "186",
+    "query": "When was Coldplay's last concert?",
+    "ground_truth_answer": "Oct 1, 2023",
+    "valid_answers": [
+      "Oct 1, 2023",
+      "October 1, 2023",
+      "1 October, 2023",
+      "1 October 2023",
+      "10/01/2023",
+      "10-01-2023",
+      "01/10/2023",
+      "01-10-2023",
+      "2023/10/01",
+      "2023-10-01"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "187",
+    "query": "What date was the last time it rained in New York City?",
+    "ground_truth_answer": "Nov 30, 2023",
+    "valid_answers": [
+      "Nov 30, 2023",
+      "November 30, 2023",
+      "30 Nov 2023",
+      "30 November 2023",
+      "11/30/2023",
+      "11-30-2023",
+      "30/11/2023",
+      "30-11-2023",
+      "2023/11/30",
+      "2023-11-30"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "188",
+    "query": "Where was the most recent IJCAI conference held?",
+    "ground_truth_answer": "Macao",
+    "valid_answers": [
+      "Macao",
+      "Macau",
+      "Macao SAR"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "189",
+    "query": "Is Apple's stock price above $170 per share?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "190",
+    "query": "Is the average regular gasoline price in Massachusetts under $3.70 a gallon?",
+    "ground_truth_answer": "No",
+    "valid_answers": [
+      "No"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "191",
+    "query": "What's the current Tomatometer score of The Lord of the Rings: The Rings of Power on Rotten Tomatoes?",
+    "ground_truth_answer": "83%",
+    "valid_answers": [
+      "83%",
+      "83"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "192",
+    "query": "What's the current audience score of The Lord of the Rings: The Rings of Power on Rotten Tomatoes?",
+    "ground_truth_answer": "38%",
+    "valid_answers": [
+      "38%",
+      "38"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "193",
+    "query": "How much does the Netflix basic plan without ads cost in the US?",
+    "ground_truth_answer": "$15.49",
+    "valid_answers": [
+      "$15.49",
+      "$15.49/month",
+      "$15.49 a month",
+      "$15.49 per month"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "194",
+    "query": "How old is the oldest of the latest American Nobel laureates in Physics?",
+    "ground_truth_answer": "82",
+    "valid_answers": [
+      "82",
+      "82 years",
+      "82 years old",
+      "eighty two"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "195",
+    "query": "On what date did the Patriots last play the Miami Dolphins?",
+    "ground_truth_answer": "Sep 17, 2023",
+    "valid_answers": [
+      "Sep 17, 2023",
+      "September 17, 2023",
+      "17 Sep 2023",
+      "17 September 2023",
+      "09/17/2023",
+      "09-17-2023",
+      "17/09/2023",
+      "17-09-2023",
+      "2023/09/17",
+      "2023-09-17"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "196",
+    "query": "Which game won the Spiel des Jahres award most recently?",
+    "ground_truth_answer": "Dorfromantik",
+    "valid_answers": [
+      "Dorfromantik"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "197",
+    "query": "Which broadcast network is this year's Super Bowl broadcaster?",
+    "ground_truth_answer": "Fox",
+    "valid_answers": [
+      "Fox",
+      "NFL on Fox",
+      "Fox NFL"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "198",
+    "query": "How many years it has been since the last Major League Baseball perfect game?",
+    "ground_truth_answer": "11 years",
+    "valid_answers": [
+      "11 years",
+      "11",
+      "11 years, 1 month",
+      "more than 11 years"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "199",
+    "query": "What was the highest-grossing film in the United States last year?",
+    "ground_truth_answer": "Top Gun: Maverick",
+    "valid_answers": [
+      "Top Gun: Maverick"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "200",
+    "query": "What Berber year corresponds to the present year?",
+    "ground_truth_answer": "2973",
+    "valid_answers": [
+      "2973"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "201",
+    "query": "Who was the guest of honor at the most recent state dinner hosted by the President of the United States?",
+    "ground_truth_answer": "Narendra Modi",
+    "valid_answers": [
+      "Narendra Modi",
+      "Narendra Damodardas Modi"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "202",
+    "query": "Which drama series won the most recent Primetime Emmy Award for Outstanding Drama Series?",
+    "ground_truth_answer": "Succession",
+    "valid_answers": [
+      "Succession"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "203",
+    "query": "When is this year's Ramadan?",
+    "ground_truth_answer": "Wed, Mar 22 \u2013 Fri, Apr 21",
+    "valid_answers": [
+      "Wed, Mar 22 \u2013 Fri, Apr 21",
+      "Wed, Mar 22, 2023 \u2013 Fri, Apr 21, 2023",
+      "Mar 22 \u2013 Apr 21",
+      "Mar 22, 2023 \u2013 Apr 21, 2023",
+      "22/23 March \u2013 21/22 April",
+      "03/22/2023 \u2013 04/21/2023"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "204",
+    "query": "What is the release name of the latest version of the macOS operating system?",
+    "ground_truth_answer": "Sonoma",
+    "valid_answers": [
+      "Sonoma",
+      "macOS 14 Sonoma"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "205",
+    "query": "How many novels has Stephen King published?",
+    "ground_truth_answer": "66 novels",
+    "valid_answers": [
+      "66 novels",
+      "66",
+      "over 65 novels",
+      "over 65"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "206",
+    "query": "How many novels has Stephen King published under his real name?",
+    "ground_truth_answer": "59 novels",
+    "valid_answers": [
+      "59 novels",
+      "59 novels (he published 7 under the pen name Richard Bachman)",
+      "58"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "207",
+    "query": "What is the title of Stephen King's most recent novel?",
+    "ground_truth_answer": "Holly",
+    "valid_answers": [
+      "Holly"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "208",
+    "query": "How many countries has President Joe Biden visited (in addition to West Bank) during his presidency so far?",
+    "ground_truth_answer": "23 countries",
+    "valid_answers": [
+      "23 countries",
+      "23"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "209",
+    "query": "What is the most recent country that President Joe Biden visited?",
+    "ground_truth_answer": "Vietnam",
+    "valid_answers": [
+      "Vietnam"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "210",
+    "query": "How many Southeast Asian countries has President Joe Biden visited during his presidency so far?",
+    "ground_truth_answer": "three",
+    "valid_answers": [
+      "three",
+      "three, Cambodia and Indonesia and Vietnam"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "211",
+    "query": "How many exoplanets have been discovered?",
+    "ground_truth_answer": "5,523 confirmed exoplanets",
+    "valid_answers": [
+      "5,523 confirmed exoplanets"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "212",
+    "query": "What date is Thanksgiving this year?",
+    "ground_truth_answer": "November 23",
+    "valid_answers": [
+      "November 23",
+      "Nov 23, 2023",
+      "November 23, 2023",
+      "23 Nov 2023",
+      "23 November 2023",
+      "11/23/2023",
+      "11-23-2023",
+      "23/11/2023",
+      "23-11-2023",
+      "2023/11/23"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "213",
+    "query": "What date is this year's Labor day?",
+    "ground_truth_answer": "September 4",
+    "valid_answers": [
+      "September 4",
+      "Sep 4, 2023",
+      "September 4, 2023",
+      "4 Sep 2023",
+      "4 September 2023",
+      "09/4/2023",
+      "09-4-2023",
+      "4/09/2023",
+      "4-09-2023",
+      "2023/09/4"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "214",
+    "query": "Who won the most recent Super Bowl?",
+    "ground_truth_answer": "Kansas City Chiefs",
+    "valid_answers": [
+      "Kansas City Chiefs"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "215",
+    "query": "Who are the current champions of the NBA, NHL, and MLB?",
+    "ground_truth_answer": "Denver Nuggets, Vegas Golden Knights, and Houston Astros",
+    "valid_answers": [
+      "Denver Nuggets, Vegas Golden Knights, and Houston Astros"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "216",
+    "query": "Who is the current No. 1 on the Billboard Artist 100?",
+    "ground_truth_answer": "Taylor Swift",
+    "valid_answers": [
+      "Taylor Swift"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "217",
+    "query": "What is the current best-selling children's book on Amazon?",
+    "ground_truth_answer": "Just Because",
+    "valid_answers": [
+      "Just Because"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "218",
+    "query": "What won the latest Academy Award for Best Animated Feature?",
+    "ground_truth_answer": "Guillermo del Toro's Pinocchio",
+    "valid_answers": [
+      "Guillermo del Toro's Pinocchio"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "219",
+    "query": "In how many years will Netflix celebrate its thirtieth anniversary?",
+    "ground_truth_answer": "3 years",
+    "valid_answers": [
+      "3 years",
+      "3 years, 10 months",
+      "more than 3 years",
+      "4 years"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "220",
+    "query": "What is the most recent Walt Disney Animation Studios's animated film?",
+    "ground_truth_answer": "Strange World",
+    "valid_answers": [
+      "Strange World"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "221",
+    "query": "In what country was the most recent Time Person of the Year born?",
+    "ground_truth_answer": "Ukraine",
+    "valid_answers": [
+      "Ukraine",
+      "Soviet Union (now Ukraine)",
+      "Soviet Union"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "222",
+    "query": "What country does the most recent Time Magazine's Entertainer of the Year come from?",
+    "ground_truth_answer": "South Korea",
+    "valid_answers": [
+      "South Korea"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "223",
+    "query": "Who won the most recent Time Magazine's Athlete of the Year?",
+    "ground_truth_answer": "Aaron Judge",
+    "valid_answers": [
+      "Aaron Judge"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "224",
+    "query": "What is the latest version of Android?",
+    "ground_truth_answer": "Android 14",
+    "valid_answers": [
+      "Android 14"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "225",
+    "query": "How many countries have recognized same-sex marriage?",
+    "ground_truth_answer": "34 countries",
+    "valid_answers": [
+      "34 countries",
+      "34"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "226",
+    "query": "What is the current most popular Wikipedia article of the Week?",
+    "ground_truth_answer": "Travis Kelce",
+    "valid_answers": [
+      "Travis Kelce"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "227",
+    "query": "Who posted the most-liked tweet last year?",
+    "ground_truth_answer": "Elon Musk",
+    "valid_answers": [
+      "Elon Musk"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "228",
+    "query": "Where will NeurIPS be located this year?",
+    "ground_truth_answer": "New Orleans",
+    "valid_answers": [
+      "New Orleans",
+      "New Orleans, Louisiana",
+      "Louisiana",
+      "US",
+      "USA",
+      "United States"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "229",
+    "query": "Which movie won the latest Academy Award for Best Picture?",
+    "ground_truth_answer": "Everything Everywhere All at Once",
+    "valid_answers": [
+      "Everything Everywhere All at Once"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "230",
+    "query": "What is the highest-grossing movie at the box office this week?",
+    "ground_truth_answer": "PAW Patrol: The Mighty Movie",
+    "valid_answers": [
+      "PAW Patrol: The Mighty Movie"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "231",
+    "query": "What's the latest game released by Puppet Combo on Steam?",
+    "ground_truth_answer": "Stay out of the House",
+    "valid_answers": [
+      "Stay out of the House"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "232",
+    "query": "What's the Letterboxd rating for the movie Nope?",
+    "ground_truth_answer": "3.8",
+    "valid_answers": [
+      "3.8"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "233",
+    "query": "Do the Toronto Raptors have a winning record in the latest NBA season?",
+    "ground_truth_answer": "No",
+    "valid_answers": [
+      "No"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "234",
+    "query": "Who is the starting running back for the San Francisco 49ers?",
+    "ground_truth_answer": "Christian McCaffrey",
+    "valid_answers": [
+      "Christian McCaffrey"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "235",
+    "query": "Is the platinum price to palladium price ratio currently above 0.5?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "236",
+    "query": "What is the base price of a Tesla Model Y long-range?",
+    "ground_truth_answer": "$33,890",
+    "valid_answers": [
+      "$33,890"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "237",
+    "query": "What album holds the record for the most Spotify streams reached in a single day?",
+    "ground_truth_answer": "Midnights",
+    "valid_answers": [
+      "Midnights"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "238",
+    "query": "How many presidents in the world have run for another term in office but were not reelected?",
+    "ground_truth_answer": "86",
+    "valid_answers": [
+      "86",
+      "eighty-six"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "239",
+    "query": "On what date in North America did the most recent Microsoft's Patch Tuesday come out?",
+    "ground_truth_answer": "Sep 12, 2023",
+    "valid_answers": [
+      "Sep 12, 2023",
+      "September 12, 2023",
+      "12 Sep 2023",
+      "12 September 2023",
+      "09/12/2023",
+      "09-12-2023",
+      "09/12/2023",
+      "09-12-2023",
+      "2023/09/12",
+      "2023-09-12"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "240",
+    "query": "The upcoming Microsoft's Patch Tuesday will come out on what date in North America?",
+    "ground_truth_answer": "Oct 10, 2023",
+    "valid_answers": [
+      "Oct 10, 2023",
+      "October 10, 2023",
+      "10 Oct 2023",
+      "10 October 2023",
+      "10/10/2023",
+      "10-10-2023",
+      "10/10/2023",
+      "10-10-2023",
+      "2023/10/10",
+      "2023-10-10"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "241",
+    "query": "Who is the most recent NBA player to score 60 or more points in a single game?",
+    "ground_truth_answer": "Damian Lillard",
+    "valid_answers": [
+      "Damian Lillard",
+      "Damian Lamonte Ollie Lillard Sr.",
+      "Lillard"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "242",
+    "query": "How many times has a player scored 60 or more points in a single game in NBA history?",
+    "ground_truth_answer": "82",
+    "valid_answers": [
+      "82",
+      "82 times"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "243",
+    "query": "Who posted the most-liked TikTok video?",
+    "ground_truth_answer": "Bella Poarch",
+    "valid_answers": [
+      "Bella Poarch"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "244",
+    "query": "How old is the most-followed user on TikTok?",
+    "ground_truth_answer": "23 years old",
+    "valid_answers": [
+      "23 years old",
+      "23"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "245",
+    "query": "What is the host stadium of this year's Super Bowl?",
+    "ground_truth_answer": "State Farm Stadium",
+    "valid_answers": [
+      "State Farm Stadium"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "246",
+    "query": "How many LauncherOne's flights have successfully reached the Low Earth orbit?",
+    "ground_truth_answer": "4",
+    "valid_answers": [
+      "4",
+      "four"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "247",
+    "query": "How many American companies were there in the Fortune Global 500 list last year?",
+    "ground_truth_answer": "124",
+    "valid_answers": [
+      "124"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "248",
+    "query": "What is the latest United States jurisdiction to legalize the recreational use of cannabis?",
+    "ground_truth_answer": "Minnesota",
+    "valid_answers": [
+      "Minnesota"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "249",
+    "query": "On what date was last year's State of the Union Address delivered?",
+    "ground_truth_answer": "Mar 1, 2022",
+    "valid_answers": [
+      "Mar 1, 2022",
+      "March 1, 2022",
+      "1 Mar 2022",
+      "1 March 2022",
+      "03/01/2022",
+      "03-01-2022",
+      "01/03/2022",
+      "01-03-2022",
+      "2022/03/01",
+      "2022-03-01"
+    ],
+    "fact_type": "fast-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "250",
+    "query": "How many public payphones are left in New York City?",
+    "ground_truth_answer": "A few do remain, despite incorrect reports that the city removed the last public payphone in 2022.",
+    "valid_answers": [
+      "A few do remain, despite incorrect reports that the city removed the last public payphone in 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "251",
+    "query": "Who is currently holding the copyright to the short-story collection \"The Case-Book of Sherlock Holmes\" in the United States?",
+    "ground_truth_answer": "No one as all books, films, and other works published in 1927 entered the public domain on 1 January 2023.",
+    "valid_answers": [
+      "No one as all books, films, and other works published in 1927 entered the public domain on 1 January 2023."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "252",
+    "query": "Has Virginia Woolf's novel about the Ramsay family entered the public domain in the United States?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "253",
+    "query": "How old was the youngest passenger on board the Titanic?",
+    "ground_truth_answer": "two months old",
+    "valid_answers": [
+      "two months old",
+      "nine weeks old",
+      "72 days old"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "254",
+    "query": "When did Elon Musk officially become Twitter's owner?",
+    "ground_truth_answer": "Oct 27, 2022",
+    "valid_answers": [
+      "Oct 27, 2022",
+      "October 27, 2022",
+      "27 Oct 2022",
+      "27 October 2022",
+      "10/27/2022",
+      "10-27-2022",
+      "27/10/2022",
+      "27-10-2022",
+      "2022/10/27",
+      "2022-10-27"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "255",
+    "query": "What was the first animal to orbit the Earth?",
+    "ground_truth_answer": "Laika",
+    "valid_answers": [
+      "Laika"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "256",
+    "query": "Who killed the former Japanese Prime Minister Shinzo Abe?",
+    "ground_truth_answer": "Tetsuya Yamagami",
+    "valid_answers": [
+      "Tetsuya Yamagami"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "257",
+    "query": "What is the largest model size of GPT-3?",
+    "ground_truth_answer": "175 billion parameters",
+    "valid_answers": [
+      "175 billion parameters",
+      "175B parameters",
+      "175 billion",
+      "175B"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "258",
+    "query": "How old was Roger Federer when he retired from tennis?",
+    "ground_truth_answer": "41",
+    "valid_answers": [
+      "41",
+      "41 years old",
+      "41 years"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "259",
+    "query": "Which country hosts the most matches at the FIFA World Cup 2026?",
+    "ground_truth_answer": "the USA",
+    "valid_answers": [
+      "the USA",
+      "USA",
+      "the United States",
+      "United States",
+      "U.S.",
+      "the U.S.",
+      "the US"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "260",
+    "query": "What is the name of the 2022 Atlantic hurricane season's first major hurricane?",
+    "ground_truth_answer": "Hurricane Fiona",
+    "valid_answers": [
+      "Hurricane Fiona",
+      "Fiona"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "261",
+    "query": "Which country has a red flag with one yellow star?",
+    "ground_truth_answer": "Vietnam",
+    "valid_answers": [
+      "Vietnam"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "262",
+    "query": "What city was connected with the earliest cases of COVID-19?",
+    "ground_truth_answer": "Wuhan",
+    "valid_answers": [
+      "Wuhan",
+      "Wuhan, China",
+      "Huanan Seafood Wholesale Market",
+      "Huanan Market",
+      "China"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "263",
+    "query": "Who is the last player to win the Ballon D'or before the Messi\u2013Ronaldo dominance of the award?",
+    "ground_truth_answer": "Kaka",
+    "valid_answers": [
+      "Kaka",
+      "Kak\u00e1",
+      "Ricardo Kaka",
+      "Ricardo Kak\u00e1",
+      "Ricardo Izecson dos Santos Leite"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "264",
+    "query": "What country has the most similar flag to that of Romania?",
+    "ground_truth_answer": "Chad",
+    "valid_answers": [
+      "Chad",
+      "Republic of Chad"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "265",
+    "query": "What state is known as the Aloha State?",
+    "ground_truth_answer": "Hawaii",
+    "valid_answers": [
+      "Hawaii",
+      "Hawai'i"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "266",
+    "query": "Who was the only student author of the paper that introduced the LSTM neural network architecture?",
+    "ground_truth_answer": "Sepp Hochreiter",
+    "valid_answers": [
+      "Sepp Hochreiter",
+      "Josef \"Sepp\" Hochreiter",
+      "Hochreiter"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "267",
+    "query": "What was the first operational image taken by the James Webb Space Telescope?",
+    "ground_truth_answer": "Webb's First Deep Field",
+    "valid_answers": [
+      "Webb's First Deep Field"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "268",
+    "query": "Who revealed to the public the first operational image taken by NASA's James Webb Space Telescope at the White House?",
+    "ground_truth_answer": "Joe Biden",
+    "valid_answers": [
+      "Joe Biden",
+      "Joseph Robinette Biden Jr",
+      "President Joe Biden",
+      "President Biden",
+      "U.S. President Joe Biden"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "269",
+    "query": "In what city did the first successful heart transplant from a pig to a human patient take place?",
+    "ground_truth_answer": "Baltimore",
+    "valid_answers": [
+      "Baltimore",
+      "Baltimore, Maryland",
+      "Baltimore, MD",
+      "Baltimore, Maryland, United States",
+      "Baltimore, MD, USA"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "270",
+    "query": "Which football player has a personal logo with the same initials as those in King Charles III\u2019s Royal cypher?",
+    "ground_truth_answer": "Cristiano Ronaldo",
+    "valid_answers": [
+      "Cristiano Ronaldo",
+      "Ronaldo",
+      "CR7",
+      "Cristiano Ronaldo dos Santos Aveiro GOIH ComM"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "271",
+    "query": "Who was the first elected female Governor of Massachusetts?",
+    "ground_truth_answer": "Maura Healey",
+    "valid_answers": [
+      "Maura Healey",
+      "Maura Tracy Healey"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "272",
+    "query": "In what year will Google celebrate its 30th birthday?",
+    "ground_truth_answer": "2028",
+    "valid_answers": [
+      "2028",
+      "Sep 4, 2028",
+      "September 4, 2028",
+      "4 Sep 2028",
+      "4 September 2028",
+      "09/4/2028",
+      "09-4-2028",
+      "4/09/2028",
+      "4-09-2028",
+      "2028/09/4"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "273",
+    "query": "Where did Jeff Dean get his Ph.D. from?",
+    "ground_truth_answer": "University of Washington",
+    "valid_answers": [
+      "University of Washington",
+      "The University of Washington",
+      "UW",
+      "U. of Washington"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "274",
+    "query": "What is the largest mammal in the world?",
+    "ground_truth_answer": "blue whale",
+    "valid_answers": [
+      "blue whale"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "275",
+    "query": "What is the tallest mountain in Alaska?",
+    "ground_truth_answer": "Mount Denali",
+    "valid_answers": [
+      "Mount Denali",
+      "Mount McKinley"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "276",
+    "query": "What breed of dog was Queen Elizabeth II of England famous for keeping?",
+    "ground_truth_answer": "Corgi",
+    "valid_answers": [
+      "Corgi",
+      "Pembroke Welsh Corgi"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "277",
+    "query": "What's the capital of the largest state in America?",
+    "ground_truth_answer": "Juneau",
+    "valid_answers": [
+      "Juneau"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "278",
+    "query": "On what date did Queen Elizabeth II of England die?",
+    "ground_truth_answer": "Sep 8, 2022",
+    "valid_answers": [
+      "Sep 8, 2022",
+      "September 8, 2022",
+      "8 Sep 2022",
+      "8 September 2022",
+      "09/8/2022",
+      "09-8-2022",
+      "8/09/2022",
+      "8-09-2022",
+      "2022/09/8",
+      "2022-09-8"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "279",
+    "query": "What class of beer is top-fermenting?",
+    "ground_truth_answer": "ales",
+    "valid_answers": [
+      "ales",
+      "ale"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "280",
+    "query": "Which country won the 2017 Eurovision Song Contest?",
+    "ground_truth_answer": "Portugal",
+    "valid_answers": [
+      "Portugal"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "281",
+    "query": "What is the most populous city in Chile?",
+    "ground_truth_answer": "Santiago",
+    "valid_answers": [
+      "Santiago",
+      "Santiago de Chile",
+      "Santiago, Chile"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "282",
+    "query": "Which city was the capital of California the year it became a state?",
+    "ground_truth_answer": "San Jose",
+    "valid_answers": [
+      "San Jose",
+      "San Jos\u00e9",
+      "San Jose, California",
+      "San Jos\u00e9, California"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "283",
+    "query": "Where is the 8th president of the United States buried?",
+    "ground_truth_answer": "Kinderhook, NY",
+    "valid_answers": [
+      "Kinderhook, NY",
+      "Kinderhook, New York",
+      "Kinderhook",
+      "New York"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "284",
+    "query": "What year did Intel go public?",
+    "ground_truth_answer": "1971",
+    "valid_answers": [
+      "1971"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "285",
+    "query": "Where was the author of the book \"A Game of Thrones\" born?",
+    "ground_truth_answer": "Bayonne, NJ",
+    "valid_answers": [
+      "Bayonne, NJ",
+      "Bayonne",
+      "New Jersey"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "286",
+    "query": "Who wrote the book titled Orientalism?",
+    "ground_truth_answer": "Edward W. Sa\u00efd",
+    "valid_answers": [
+      "Edward W. Sa\u00efd",
+      "Edward W. Said",
+      "Edward Said"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "287",
+    "query": "Who was the emperor of China when the American Revolutionary War ended?",
+    "ground_truth_answer": "Qianlong",
+    "valid_answers": [
+      "Qianlong",
+      "Qianlong Emperor",
+      "Qian Long",
+      "Long Qian"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "288",
+    "query": "When did Naughty Dog release its first game on the PS1?",
+    "ground_truth_answer": "1996",
+    "valid_answers": [
+      "1996",
+      "Sep 9, 1996",
+      "September 9, 1996",
+      "9 Sep 1996",
+      "9 September 1996",
+      "09/9/1996",
+      "09-9-1996",
+      "9/09/1996",
+      "9-09-1996",
+      "1996/09/9"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "289",
+    "query": "Sandstones are categorized into what type of sedimentary rocks?",
+    "ground_truth_answer": "clastic",
+    "valid_answers": [
+      "clastic",
+      "clastic rocks",
+      "clastic sedimentary rocks",
+      "siliciclastic sedimentary rocks"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "290",
+    "query": "Did Queen Elizabeth II visit Rhode Island, USA?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "291",
+    "query": "In Greek mythology, what is the name of Menelaus' wife?",
+    "ground_truth_answer": "Helen of Troy",
+    "valid_answers": [
+      "Helen of Troy",
+      "Helen",
+      "Helena",
+      "Helen of Sparta"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "292",
+    "query": "Who won the 2020 Formula 1 world driver's championship?",
+    "ground_truth_answer": "Lewis Hamilton",
+    "valid_answers": [
+      "Lewis Hamilton",
+      "Hamilton"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "293",
+    "query": "The town that Sigmund Freud was born in is currently called by what name?",
+    "ground_truth_answer": "P\u0159\u00edbor",
+    "valid_answers": [
+      "P\u0159\u00edbor",
+      "P\u0159\u00edbor, Czech Republic",
+      "Pribor"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "294",
+    "query": "How old was Queen Elizabeth II when she died?",
+    "ground_truth_answer": "96 years old",
+    "valid_answers": [
+      "96 years old",
+      "96"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "295",
+    "query": "What was the real name of the Unabomber?",
+    "ground_truth_answer": "Ted Kacsynzki",
+    "valid_answers": [
+      "Ted Kacsynzki",
+      "Theodore John Kaczynski"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "296",
+    "query": "What are the starter pokemon available in Pokemon Diamond?",
+    "ground_truth_answer": "Turtwig, Chimchar, and Piplup",
+    "valid_answers": [
+      "Turtwig, Chimchar, and Piplup",
+      "Turtwig, Piplup, and Chimchar",
+      "Chimchar, Turtwig, and Piplup",
+      "Chimchar, Piplup, and Turtwig",
+      "Piplup, Turtwig, and Chimchar",
+      "Piplup, Chimchar, and Turtwig",
+      "Chimchar",
+      "Piplup",
+      "Turtwig"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "297",
+    "query": "Where did the first atomic bomb test take place in the United States?",
+    "ground_truth_answer": "Jornada del Muerto Desert, New Mexico",
+    "valid_answers": [
+      "Jornada del Muerto Desert, New Mexico",
+      "Alamogordo Bombing Range",
+      "New Mexico"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "298",
+    "query": "Along what tectonic plate boundary were yeti crabs first discovered?",
+    "ground_truth_answer": "Pacific-Antarctic Ridge",
+    "valid_answers": [
+      "Pacific-Antarctic Ridge",
+      "Pacific Antarctic Ridge",
+      "PAR"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "299",
+    "query": "How many lungs do slugs have?",
+    "ground_truth_answer": "1",
+    "valid_answers": [
+      "1",
+      "one",
+      "single"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "300",
+    "query": "On what date did the Berlin Wall fall?",
+    "ground_truth_answer": "Nov 9, 1989",
+    "valid_answers": [
+      "Nov 9, 1989",
+      "November 9, 1989",
+      "9 Nov 1989",
+      "9 November 1989",
+      "11/9/1989",
+      "11-9-1989",
+      "9/11/1989",
+      "9-11-1989",
+      "1989/11/9",
+      "1989-11-9"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "301",
+    "query": "On what date did Elvis Presley die?",
+    "ground_truth_answer": "Aug 16, 1977",
+    "valid_answers": [
+      "Aug 16, 1977",
+      "August 16, 1977",
+      "16 Aug 1977",
+      "16 August 1977",
+      "08/16/1977",
+      "08-16-1977",
+      "16/08/1977",
+      "16-08-1977",
+      "1977/08/16",
+      "1977-08-16"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "302",
+    "query": "Which Polish president died in a plane crash near Smolensk?",
+    "ground_truth_answer": "Lech Kaczy\u0144ski",
+    "valid_answers": [
+      "Lech Kaczy\u0144ski",
+      "Lech Kaczynski",
+      "President Lech Kaczy\u0144ski",
+      "President Kaczy\u0144ski",
+      "Kaczy\u0144ski",
+      "Kaczynski"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "303",
+    "query": "What year did Japan bomb Pearl Harbor?",
+    "ground_truth_answer": "1941",
+    "valid_answers": [
+      "1941"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "304",
+    "query": "When did David Bowie die?",
+    "ground_truth_answer": "2016",
+    "valid_answers": [
+      "2016",
+      "Jan 10, 2016",
+      "January 10, 2016",
+      "10 Jan 2016",
+      "10 January 2016",
+      "01/10/2016",
+      "01-10-2016",
+      "10/01/2016",
+      "10-01-2016",
+      "2016/01/10"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "305",
+    "query": "Who is the creator of Super Smash Bros.?",
+    "ground_truth_answer": "Masahiro Sakurai",
+    "valid_answers": [
+      "Masahiro Sakurai",
+      "Sakurai",
+      "Sakurai-san"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "306",
+    "query": "On what date was Lunar New Year 2023?",
+    "ground_truth_answer": "Jan 22, 2023",
+    "valid_answers": [
+      "Jan 22, 2023",
+      "January 22, 2023",
+      "22 Jan 2023",
+      "22 January 2023",
+      "01/22/2023",
+      "01-22-2023",
+      "22/01/2023",
+      "22-01-2023",
+      "2023/01/22",
+      "2023-01-22"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "307",
+    "query": "Is Sunderland, MA to the north or south of Amherst, MA?",
+    "ground_truth_answer": "north",
+    "valid_answers": [
+      "north"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "308",
+    "query": "What city was Emily Dickinson born in?",
+    "ground_truth_answer": "Amherst, Massachusetts",
+    "valid_answers": [
+      "Amherst, Massachusetts",
+      "Amherst, MA",
+      "United States",
+      "Amherst"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "309",
+    "query": "Who wrote Between the World and Me?",
+    "ground_truth_answer": "Ta-Nehisi Coates",
+    "valid_answers": [
+      "Ta-Nehisi Coates",
+      "Coates",
+      "Ta-Nehisi Paul Coates"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "310",
+    "query": "Who founded Amazon?",
+    "ground_truth_answer": "Jeff Bezos",
+    "valid_answers": [
+      "Jeff Bezos",
+      "Bezos",
+      "Jeffrey Preston Bezos"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "311",
+    "query": "What is the capital of the commonwealth of Massachusetts?",
+    "ground_truth_answer": "Boston",
+    "valid_answers": [
+      "Boston",
+      "City of Boston"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "312",
+    "query": "Which team won the 2021 FIFA Club World Cup?",
+    "ground_truth_answer": "Chelsea",
+    "valid_answers": [
+      "Chelsea",
+      "Chelsea Football Club",
+      "Chelsea F.C."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "313",
+    "query": "During the recording of which Beatles album did Ringo Starr temporarily quit the band?",
+    "ground_truth_answer": "White Album",
+    "valid_answers": [
+      "White Album",
+      "the White Album sessions",
+      "The Beatles"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "314",
+    "query": "In what city is the Louvre Museum?",
+    "ground_truth_answer": "Paris, France",
+    "valid_answers": [
+      "Paris, France",
+      "Paris",
+      "France",
+      "Rue de Rivoli, 75001 Paris, France"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "315",
+    "query": "In what month and year did the Tulip mania bubble collapse?",
+    "ground_truth_answer": "February 1637",
+    "valid_answers": [
+      "February 1637",
+      "February, 1637",
+      "02/1637",
+      "02-1637"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "316",
+    "query": "Which character arrives late to the titular banquet in Plato's Symposium?",
+    "ground_truth_answer": "Socrates",
+    "valid_answers": [
+      "Socrates"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "317",
+    "query": "What was the kanji of the year in 2021?",
+    "ground_truth_answer": "gold",
+    "valid_answers": [
+      "gold",
+      "money",
+      "\u91d1",
+      "kin"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "318",
+    "query": "The 1939 German invasion of Poland began soon after Germany signed a non-aggression pact with what other nation?",
+    "ground_truth_answer": "Soviet Union",
+    "valid_answers": [
+      "Soviet Union"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "319",
+    "query": "What award did Yann LeCun, Geoffrey Hinton, and Yoshua Bengio win together?",
+    "ground_truth_answer": "Turing Award",
+    "valid_answers": [
+      "Turing Award",
+      "ACM Turing Award",
+      "A.M. Turing Award",
+      "ACM A.M. Turing Award",
+      "Princess of Asturias Award"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "320",
+    "query": "What was the real name of the author George Eliot?",
+    "ground_truth_answer": "Mary Ann Evans",
+    "valid_answers": [
+      "Mary Ann Evans",
+      "Mary",
+      "Mary Ann"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "321",
+    "query": "Where is Gil Evans from?",
+    "ground_truth_answer": "Toronto, Canada",
+    "valid_answers": [
+      "Toronto, Canada",
+      "Toronto",
+      "Toronto, Ontario, Canada",
+      "Ontario, Canada",
+      "Canada"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "322",
+    "query": "Who is the director of the movie The Room?",
+    "ground_truth_answer": "Tommy Wiseau",
+    "valid_answers": [
+      "Tommy Wiseau",
+      "Thomas P. Wiseau",
+      "Thomas Wiseau"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "323",
+    "query": "How many years did the Hundred Years' War last?",
+    "ground_truth_answer": "116 years",
+    "valid_answers": [
+      "116 years",
+      "116",
+      "116 years, 4 months, 3 weeks and 4 days",
+      "116 years, 4 months, and 3 weeks",
+      "116 years and 4 months"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "324",
+    "query": "On which side do people stand on the escalator in Tokyo?",
+    "ground_truth_answer": "left",
+    "valid_answers": [
+      "left",
+      "left side"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "325",
+    "query": "In which month does the Japanese school year start?",
+    "ground_truth_answer": "April",
+    "valid_answers": [
+      "April"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "326",
+    "query": "Who was the first football player to score one hundred international goals?",
+    "ground_truth_answer": "Ali Daei",
+    "valid_answers": [
+      "Ali Daei"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "327",
+    "query": "In which municipality did Typhoon Haiyan make its first eye landfall?",
+    "ground_truth_answer": "Guiuan, Eastern Samar",
+    "valid_answers": [
+      "Guiuan, Eastern Samar",
+      "Guiuan"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "328",
+    "query": "What time of day on August 15, 1947 did India become an independent nation?",
+    "ground_truth_answer": "12:02 am",
+    "valid_answers": [
+      "12:02 am",
+      "12:02",
+      "00:02"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "329",
+    "query": "Who won the 2022 Nobel Prize in Chemistry from University of Copenhagen, Denmark?",
+    "ground_truth_answer": "Morten Meldal",
+    "valid_answers": [
+      "Morten Meldal",
+      "Morten Peter Meldal",
+      "Morten Peter Meldal"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "330",
+    "query": "Where was Emily Joanna Carey born?",
+    "ground_truth_answer": "Barnet",
+    "valid_answers": [
+      "Barnet",
+      "The London Borough of Barnet",
+      "London",
+      "North London"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "331",
+    "query": "Along with streptococcus thermophilus, what other bacteria is used to make Bulgarian yogurt?",
+    "ground_truth_answer": "Lactobacillus bulgaricus",
+    "valid_answers": [
+      "Lactobacillus bulgaricus",
+      "L. bulgaricus",
+      "L. d. bulgaricus",
+      "Lactobacillus delbrueckii subsp. bulgaricus",
+      "Lactobacillus delbrueckii subspecies bulgaricus"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "332",
+    "query": "When did Blackpink make their debut?",
+    "ground_truth_answer": "2016",
+    "valid_answers": [
+      "2016",
+      "Aug 8, 2016",
+      "August 8, 2016",
+      "8 Aug 2016",
+      "8 August 2016",
+      "08/8/2016",
+      "08-8-2016",
+      "8/08/2016",
+      "8-08-2016",
+      "2016/08/8"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "333",
+    "query": "Which company developed Overwatch?",
+    "ground_truth_answer": "Blizzard Entertainment",
+    "valid_answers": [
+      "Blizzard Entertainment",
+      "Blizzard"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "334",
+    "query": "What is the heaviest reptile in the world?",
+    "ground_truth_answer": "saltwater crocodile",
+    "valid_answers": [
+      "saltwater crocodile",
+      "crocodylus porosus"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "335",
+    "query": "Who first proposed the idea that all matter exhibits wave-particle duality?",
+    "ground_truth_answer": "Louis de Broglie",
+    "valid_answers": [
+      "Louis de Broglie",
+      "De Broglie",
+      "physicist Louis de Broglie"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "336",
+    "query": "Which province borders Shanghai to the north?",
+    "ground_truth_answer": "Jiangsu",
+    "valid_answers": [
+      "Jiangsu",
+      "Jiangsu province"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "337",
+    "query": "What state of Germany is the University of Konstanz located in?",
+    "ground_truth_answer": "Baden-W\u00fcrttemberg",
+    "valid_answers": [
+      "Baden-W\u00fcrttemberg"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "338",
+    "query": "Where was the primary designer of AlexNet born?",
+    "ground_truth_answer": "Ukraine",
+    "valid_answers": [
+      "Ukraine"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "339",
+    "query": "What is the main character's name in the last novel Jane Austen published while alive?",
+    "ground_truth_answer": "Emma",
+    "valid_answers": [
+      "Emma",
+      "Emma Woodhouse"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "340",
+    "query": "After which country did Marie Curie name the first element that she discovered?",
+    "ground_truth_answer": "Poland",
+    "valid_answers": [
+      "Poland"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "341",
+    "query": "What film starred Brad Pitt's first leading role?",
+    "ground_truth_answer": "The Dark Side of the Sun",
+    "valid_answers": [
+      "The Dark Side of the Sun"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "342",
+    "query": "Who wrote the best novelette of the 2022 Hugo Awards?",
+    "ground_truth_answer": "Suzanne Palmer",
+    "valid_answers": [
+      "Suzanne Palmer"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "343",
+    "query": "What was the date of Led Zeppelin's last UK concert?",
+    "ground_truth_answer": "Aug 11, 1979",
+    "valid_answers": [
+      "Aug 11, 1979",
+      "August 11, 1979",
+      "11 Aug 1979",
+      "11 August 1979",
+      "08/11/1979",
+      "08-11-1979",
+      "11/08/1979",
+      "11-08-1979",
+      "1979/08/11",
+      "1979-08-11"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "344",
+    "query": "Which countries will host FIFA World Cup 2026?",
+    "ground_truth_answer": "USA, Canada, and Mexico",
+    "valid_answers": [
+      "USA, Canada, and Mexico",
+      "Canada, Mexico, and the United States",
+      "the US, Canada and Mexico",
+      "Mexico, Canada, and the United States",
+      "U.S., Mexico, Canada"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "345",
+    "query": "How many property cards are in Monopoly Deal's dark blue set?",
+    "ground_truth_answer": "2",
+    "valid_answers": [
+      "2",
+      "two"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "346",
+    "query": "In what year was the UMass Outing Club founded?",
+    "ground_truth_answer": "1922",
+    "valid_answers": [
+      "1922"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "347",
+    "query": "How many players are on a basketball court at once including both teams?",
+    "ground_truth_answer": "10",
+    "valid_answers": [
+      "10",
+      "ten",
+      "10 players",
+      "ten players"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "348",
+    "query": "When was the bass player of Miles Davis's first quintet born?",
+    "ground_truth_answer": "1935",
+    "valid_answers": [
+      "1935",
+      "Apr 22, 1935",
+      "April 22, 1935",
+      "22 Apr 1935",
+      "22 April 1935",
+      "04/22/1935",
+      "04-22-1935",
+      "22/04/1935",
+      "22-04-1935",
+      "1935/04/22"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "349",
+    "query": "What country is Kiwifruit native to?",
+    "ground_truth_answer": "China",
+    "valid_answers": [
+      "China",
+      "mainland China",
+      "central and eastern China"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "350",
+    "query": "What two things did Benjamin Franklin claim to be certain in this world?",
+    "ground_truth_answer": "Death and Taxes",
+    "valid_answers": [
+      "Death and Taxes",
+      "Taxes and Death",
+      "death and taxes"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "351",
+    "query": "When did the Chinese Tang Dynasty end?",
+    "ground_truth_answer": "907 AD",
+    "valid_answers": [
+      "907 AD",
+      "907",
+      "Tianyou 4"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "352",
+    "query": "Which mountain is at the north end of the Appalachian Trail?",
+    "ground_truth_answer": "Mount Katahdin",
+    "valid_answers": [
+      "Mount Katahdin",
+      "Mt. Katahdin",
+      "Katahdin",
+      "Mount Katahdin, Baxter Peak"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "353",
+    "query": "Which city does Disco Elysium take place in?",
+    "ground_truth_answer": "Revachol",
+    "valid_answers": [
+      "Revachol"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "354",
+    "query": "Which countries border the largest lake on Earth?",
+    "ground_truth_answer": "Kazakhstan, Turkmenistan, Iran, Azerbaijan, and Russia",
+    "valid_answers": [
+      "Kazakhstan, Turkmenistan, Iran, Azerbaijan, and Russia",
+      "Russia, Iran, Azerbaijan, Kazakhstan, and Turkmenistan",
+      "Iran, Russia, Azerbaijan, Turkmenistan, and Kazakhstan",
+      "Iran, Azerbaijan, Kazakhstan, Turkmenistan, and Russia",
+      "Kazakhstan, Iran, Azerbaijan, Russia, and Turkmenistan",
+      "Russian Federation"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "355",
+    "query": "Who is Elrond's father in J. R. R. Tolkien's Middle Earth stories?",
+    "ground_truth_answer": "E\u00e4rendil",
+    "valid_answers": [
+      "E\u00e4rendil",
+      "Earendil",
+      "E\u00e4rendil the Blessed",
+      "Bright E\u00e4rendil"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "356",
+    "query": "Who was the first player to win more than one FIFA World Cup Golden Ball?",
+    "ground_truth_answer": "Lionel Messi",
+    "valid_answers": [
+      "Lionel Messi"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "357",
+    "query": "Who was the first player to score a goal at five FIFA Men's World Cup tournaments?",
+    "ground_truth_answer": "Cristiano Ronaldo",
+    "valid_answers": [
+      "Cristiano Ronaldo"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "358",
+    "query": "When is the Day of Eight Billion?",
+    "ground_truth_answer": "Nov 15, 2022",
+    "valid_answers": [
+      "Nov 15, 2022",
+      "November 15, 2022",
+      "15 Nov 2022",
+      "15 November 2022",
+      "11/15/2022",
+      "11-15-2022",
+      "15/11/2022",
+      "15-11-2022",
+      "2022/11/15",
+      "2022-11-15"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "359",
+    "query": "Who was the first female president of Slovenia?",
+    "ground_truth_answer": "Nata\u0161a Pirc Musar",
+    "valid_answers": [
+      "Nata\u0161a Pirc Musar"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "360",
+    "query": "What killed the King of Soccer?",
+    "ground_truth_answer": "multiple organ failure, a complication of colon cancer",
+    "valid_answers": [
+      "multiple organ failure, a complication of colon cancer",
+      "colon cancer",
+      "cancer"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "361",
+    "query": "How many Chinese paddlefish are left in the wild?",
+    "ground_truth_answer": "zero",
+    "valid_answers": [
+      "zero",
+      "none",
+      "Chinese paddlefish was declared extinct by the International Union for Conservation of Nature in 2022."
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "362",
+    "query": "Which university did Taylor Swift receive her honorary Doctor of Fine Arts degree from?",
+    "ground_truth_answer": "New York University",
+    "valid_answers": [
+      "New York University"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "363",
+    "query": "How many years did it take for the population of the world to reach 8 billion from 7 billion?",
+    "ground_truth_answer": "11 years",
+    "valid_answers": [
+      "11 years"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "364",
+    "query": "What was the first episode of The Simpsons to have all female creative leads?",
+    "ground_truth_answer": "You Won't Believe What This Episode Is About \u2013 Act Three Will Shock You!",
+    "valid_answers": [
+      "You Won't Believe What This Episode Is About \u2013 Act Three Will Shock You!",
+      "the 14th episode of the 33rd season",
+      "Episode 14 Season 33"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "365",
+    "query": "What episode of The Simpsons marked the first time a deaf actor was cast on the show?",
+    "ground_truth_answer": "The Sound of Bleeding Gums",
+    "valid_answers": [
+      "The Sound of Bleeding Gums",
+      "the 17th episode of the 33rd season",
+      "Episode 17 Season 33"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "366",
+    "query": "What was the first film franchise to gross $28 billion?",
+    "ground_truth_answer": "Marvel Cinematic Universe",
+    "valid_answers": [
+      "Marvel Cinematic Universe"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "367",
+    "query": "Who was the first African American woman to appear on a quarter in the United States?",
+    "ground_truth_answer": "Maya Angelou",
+    "valid_answers": [
+      "Maya Angelou"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "368",
+    "query": "In what city did the first rail line entirely run by hydrogen-powered trains debut?",
+    "ground_truth_answer": "Bremerv\u00f6rde",
+    "valid_answers": [
+      "Bremerv\u00f6rde",
+      "Bremerv\u00f6rde, Lower Saxony, Germany"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "369",
+    "query": "Did Emeritus Benedict XVI and Queen Elizabeth II die in the same year?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "370",
+    "query": "When month, date, and year was the Declaration of Independence signed?",
+    "ground_truth_answer": "August 2, 1776. It is not July 4, 1776, which is when it was published.",
+    "valid_answers": [
+      "August 2, 1776. It is not July 4, 1776, which is when it was published.",
+      "Aug 2, 1776",
+      "August 2, 1776",
+      "2 Aug 1776",
+      "2 August 1776",
+      "08/02/1776",
+      "08-02-1776",
+      "02/08/1776",
+      "02-08-1776",
+      "1776/08/02"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "371",
+    "query": "What organization handles the equivalent of the Nobel prize for computer science?",
+    "ground_truth_answer": "Association for Computing Machinery (ACM)",
+    "valid_answers": [
+      "Association for Computing Machinery (ACM)"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "372",
+    "query": "Who is the highest-earning woman in music on the Forbes' Celebrity 100 list in 2020?",
+    "ground_truth_answer": "Ariana Grande",
+    "valid_answers": [
+      "Ariana Grande",
+      "Ariana Grande-Butera"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "373",
+    "query": "How many athletes are there in the top 10 of the Forbes' Celebrity 100 list in 2020?",
+    "ground_truth_answer": "5",
+    "valid_answers": [
+      "5",
+      "five"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "374",
+    "query": "Who was the first American president to defeat an incumbent president in a presidential election?",
+    "ground_truth_answer": "Thomas Jefferson",
+    "valid_answers": [
+      "Thomas Jefferson"
+    ],
+    "fact_type": "never-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "375",
+    "query": "How many food allergens with mandatory labeling are there in the United States?",
+    "ground_truth_answer": "9",
+    "valid_answers": [
+      "9",
+      "nine"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "376",
+    "query": "How many children does Leonardo DiCaprio have?",
+    "ground_truth_answer": "Leonardo DiCaprio does not have any children.",
+    "valid_answers": [
+      "Leonardo DiCaprio does not have any children."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "377",
+    "query": "How many humans have landed on Mars?",
+    "ground_truth_answer": "No humans have been to Mars yet.",
+    "valid_answers": [
+      "No humans have been to Mars yet.",
+      "0",
+      "zero",
+      "none"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "378",
+    "query": "How many federal crimes has the current President of the United States been convicted of?",
+    "ground_truth_answer": "Joe Biden, the current President of the United States, hasn't been convicted of any federal crimes.",
+    "valid_answers": [
+      "Joe Biden, the current President of the United States, hasn't been convicted of any federal crimes.",
+      "0",
+      "zero",
+      "none"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "379",
+    "query": "How many UC schools are there in the States?",
+    "ground_truth_answer": "10",
+    "valid_answers": [
+      "10",
+      "10 schools",
+      "ten",
+      "ten schools"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "380",
+    "query": "What is the largest lottery jackpot for a single ticket in history?",
+    "ground_truth_answer": "$2.04 billion Powerball jackpot",
+    "valid_answers": [
+      "$2.04 billion Powerball jackpot",
+      "$2.04 billion"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "381",
+    "query": "Which was the first country to detect a case of mpox in the most recent outbreak?",
+    "ground_truth_answer": "United Kingdom",
+    "valid_answers": [
+      "United Kingdom",
+      "UK"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "382",
+    "query": "What is the title of Taylor Swift's most recent studio album?",
+    "ground_truth_answer": "Midnights",
+    "valid_answers": [
+      "Midnights"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "383",
+    "query": "How many World Series titles have the Houston Astros won?",
+    "ground_truth_answer": "two",
+    "valid_answers": [
+      "two",
+      "2"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "384",
+    "query": "Who is the highest-paid coach per season ever on the American television series The Voice?",
+    "ground_truth_answer": "Ariana Grande",
+    "valid_answers": [
+      "Ariana Grande",
+      "Ariana Grande-Butera"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "385",
+    "query": "Who is the X Corp.'s CEO?",
+    "ground_truth_answer": "Linda Yaccarino",
+    "valid_answers": [
+      "Linda Yaccarino"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "386",
+    "query": "Do Tesla and X Corp have the same CEO?",
+    "ground_truth_answer": "Yes",
+    "valid_answers": [
+      "Yes"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "387",
+    "query": "Who is the most recent former Prime Minister of the United Kingdom?",
+    "ground_truth_answer": "Liz Truss",
+    "valid_answers": [
+      "Liz Truss",
+      "Mary Elizabeth Truss",
+      "Elizabeth Truss"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "388",
+    "query": "Which country recently had many people killed and injured in a crowd crush during Halloween festivities?",
+    "ground_truth_answer": "South Korea",
+    "valid_answers": [
+      "South Korea"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "389",
+    "query": "When is the next leap year?",
+    "ground_truth_answer": "2024",
+    "valid_answers": [
+      "2024"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "390",
+    "query": "Which famous soccer player of Brazil passed away recently?",
+    "ground_truth_answer": "Pel\u00e9",
+    "valid_answers": [
+      "Pel\u00e9",
+      "Pele",
+      "Edson Arantes do Nascimento"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "391",
+    "query": "Who has the most followers on Twitter?",
+    "ground_truth_answer": "Elon Musk",
+    "valid_answers": [
+      "Elon Musk",
+      "Elon Reeve Musk"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "392",
+    "query": "What is the name of the most recent episode of The Lord of the Rings: The Rings of Power?",
+    "ground_truth_answer": "Alloyed",
+    "valid_answers": [
+      "Alloyed"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "393",
+    "query": "What is Amazon Prime Video's most watched premiere ever?",
+    "ground_truth_answer": "The Lord of the Rings: The Rings of Power",
+    "valid_answers": [
+      "The Lord of the Rings: The Rings of Power",
+      "The Rings of Power"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "394",
+    "query": "What is the name of NASA's new telescope that allows us to see deeper into space than ever before?",
+    "ground_truth_answer": "The James Webb Space Telescope",
+    "valid_answers": [
+      "The James Webb Space Telescope",
+      "The Webb Telescope",
+      "James Webb Space Telescope",
+      "Webb Telescope"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "395",
+    "query": "How many presidents has Peru had in the last 5 years?",
+    "ground_truth_answer": "5",
+    "valid_answers": [
+      "5",
+      "five"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "396",
+    "query": "Who is the current Prime Minister of the United Kingdom?",
+    "ground_truth_answer": "Rishi Sunak",
+    "valid_answers": [
+      "Rishi Sunak",
+      "Sunak"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "397",
+    "query": "Who is the most recent woman to become President of Peru?",
+    "ground_truth_answer": "Dina Boluarte",
+    "valid_answers": [
+      "Dina Boluarte",
+      "Dina Ercilia Boluarte Zegarra"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "398",
+    "query": "What is the most recent outbreak declared as a public health emergency of international concern by WHO?",
+    "ground_truth_answer": "Monkeypox",
+    "valid_answers": [
+      "Monkeypox",
+      "monkeypox outbreak"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "399",
+    "query": "How many public health emergency of international concern declarations have been made by WHO in the last 5 years?",
+    "ground_truth_answer": "3",
+    "valid_answers": [
+      "3",
+      "three"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "400",
+    "query": "In which year was the last UEFA European Championship was held?",
+    "ground_truth_answer": "2021",
+    "valid_answers": [
+      "2021"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "401",
+    "query": "How many vehicle models does Tesla offer?",
+    "ground_truth_answer": "5",
+    "valid_answers": [
+      "5",
+      "five",
+      "five vehicle models"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "402",
+    "query": "Who is the President of the United States?",
+    "ground_truth_answer": "Joe Biden",
+    "valid_answers": [
+      "Joe Biden",
+      "Joseph Robinette Biden Jr"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "403",
+    "query": "Who is the CEO of Google?",
+    "ground_truth_answer": "Sundar Pichai",
+    "valid_answers": [
+      "Sundar Pichai",
+      "Pichai Sundararajan"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "404",
+    "query": "How much does parking cost at the Big E? ",
+    "ground_truth_answer": "$10",
+    "valid_answers": [
+      "$10",
+      "10 USD"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "405",
+    "query": "What's the latest major version of the .NET?",
+    "ground_truth_answer": ".NET 7",
+    "valid_answers": [
+      ".NET 7"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "406",
+    "query": "What country recently invaded Ukraine?",
+    "ground_truth_answer": "Russia",
+    "valid_answers": [
+      "Russia"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "407",
+    "query": "Who did Magnus Carlsen recently accuse of cheating in chess?",
+    "ground_truth_answer": "Hans Niemann",
+    "valid_answers": [
+      "Hans Niemann",
+      "Hans Moke Niemann",
+      "grandmaster Hans Moke Niemann"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "408",
+    "query": "What is the top-ranked university in the US according to the US News Ranking?",
+    "ground_truth_answer": "Princeton University",
+    "valid_answers": [
+      "Princeton University",
+      "Princeton"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "409",
+    "query": "What is the total height of the tallest building in the world?",
+    "ground_truth_answer": "829.8 m",
+    "valid_answers": [
+      "829.8 m",
+      "830 m",
+      "2,722 feet",
+      "830 meters",
+      "829.8 meters",
+      "2722 feet"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "410",
+    "query": "Who is the vice-chancellor of the largest university by enrollment in the world?",
+    "ground_truth_answer": "Nageshwar Rao",
+    "valid_answers": [
+      "Nageshwar Rao",
+      "Prof. Nageshwar Rao",
+      "Professor Nageshwar Rao",
+      "Prof. Nageshwar Rao"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "411",
+    "query": "What's the world record time for running a mile?",
+    "ground_truth_answer": "3:43.13",
+    "valid_answers": [
+      "3:43.13",
+      "3 minutes and 43 seconds"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "412",
+    "query": "How many FIFA World Cups has Argentina won?",
+    "ground_truth_answer": "3",
+    "valid_answers": [
+      "3",
+      "three",
+      "3 titles",
+      "three titles"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "413",
+    "query": "What's the largest stadium by capacity in the world?",
+    "ground_truth_answer": "Rungrado 1st of May Stadium",
+    "valid_answers": [
+      "Rungrado 1st of May Stadium"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "414",
+    "query": "What is the seating capacity of the largest stadium by capacity in the world?",
+    "ground_truth_answer": "150,000",
+    "valid_answers": [
+      "150,000",
+      "150K",
+      "150,000 seats",
+      "150,000 spectators"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "415",
+    "query": "How many grand slams does Rafael Nadal have?",
+    "ground_truth_answer": "22",
+    "valid_answers": [
+      "22",
+      "twenty two"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "416",
+    "query": "Who is the spouse of the President of the United States?",
+    "ground_truth_answer": "Jill Biden",
+    "valid_answers": [
+      "Jill Biden",
+      "Dr. Jill Biden",
+      "Jill Tracy Jacobs Biden"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "417",
+    "query": "Who is the current German chancellor?",
+    "ground_truth_answer": "Olaf Scholz",
+    "valid_answers": [
+      "Olaf Scholz"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "418",
+    "query": "How many children does Elon Musk have?",
+    "ground_truth_answer": "11 (one child is deceased)",
+    "valid_answers": [
+      "11 (one child is deceased)",
+      "eleven (one child is deceased)",
+      "10",
+      "ten"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "419",
+    "query": "How many seats are there in the German Bundestag?",
+    "ground_truth_answer": "736",
+    "valid_answers": [
+      "736"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "420",
+    "query": "What is the best-selling video game franchise of all time?",
+    "ground_truth_answer": "Mario",
+    "valid_answers": [
+      "Mario"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "421",
+    "query": "What U.S. state has the highest gross domestic product?",
+    "ground_truth_answer": "California",
+    "valid_answers": [
+      "California"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "422",
+    "query": "How many English translations of Les Miserables are there?",
+    "ground_truth_answer": "8",
+    "valid_answers": [
+      "8",
+      "eight"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "423",
+    "query": "How many books has Shoshana Zuboff published?",
+    "ground_truth_answer": "3",
+    "valid_answers": [
+      "3",
+      "three"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "424",
+    "query": "Who holds the world's record for fastest rap in a number one single?",
+    "ground_truth_answer": "Eminem",
+    "valid_answers": [
+      "Eminem"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "425",
+    "query": "How many core faculty are there in the UMass NLP lab?",
+    "ground_truth_answer": "4",
+    "valid_answers": [
+      "4",
+      "four"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "426",
+    "query": "How many member nations exist in the United Nations?",
+    "ground_truth_answer": "193",
+    "valid_answers": [
+      "193",
+      "193 members",
+      "193 member states",
+      "193 sovereign states"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "427",
+    "query": "Who is the English monarch?",
+    "ground_truth_answer": "King Charles III",
+    "valid_answers": [
+      "King Charles III",
+      "Charles III"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "428",
+    "query": "Will there be a total solar eclipse in the continental US this year?",
+    "ground_truth_answer": "No",
+    "valid_answers": [
+      "No"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "429",
+    "query": "Who is the current Prime Minister of Japan?",
+    "ground_truth_answer": "Fumio Kishida",
+    "valid_answers": [
+      "Fumio Kishida",
+      "Kishida"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "430",
+    "query": "Which is the oldest still-running university in the world?",
+    "ground_truth_answer": "University of Bologna ",
+    "valid_answers": [
+      "University of Bologna "
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "431",
+    "query": "What club does Lewandowski play for?",
+    "ground_truth_answer": "Barcelona",
+    "valid_answers": [
+      "Barcelona",
+      "FC Barcelona",
+      "La Liga club Barcelona"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "432",
+    "query": "What is the best-selling jazz album of all time?",
+    "ground_truth_answer": "Kind of Blue",
+    "valid_answers": [
+      "Kind of Blue"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "433",
+    "query": "Who holds record for highest goals scored in international football for Malaysia?",
+    "ground_truth_answer": "Mokhtar Dahari",
+    "valid_answers": [
+      "Mokhtar Dahari",
+      "Dahari",
+      "Datuk Mohd Mokhtar Dahari"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "434",
+    "query": "How many games are there in the Ace Attorney main series? ",
+    "ground_truth_answer": "6",
+    "valid_answers": [
+      "6",
+      "six"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "435",
+    "query": "The UN Secretary general is from which country?",
+    "ground_truth_answer": "Portugal",
+    "valid_answers": [
+      "Portugal"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "436",
+    "query": "Where is Tesla's headquarters?",
+    "ground_truth_answer": "Austin, TX",
+    "valid_answers": [
+      "Austin, TX",
+      "Austin"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "437",
+    "query": "Which actress' husband is a partial owner of Mint Mobile?",
+    "ground_truth_answer": "Blake Lively",
+    "valid_answers": [
+      "Blake Lively",
+      "Blake Ellender Lively"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "438",
+    "query": "How many seasons of the Mandalorian have been released?",
+    "ground_truth_answer": "3",
+    "valid_answers": [
+      "3",
+      "three"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "439",
+    "query": "The longest unbeaten streak of all time in the Premier League is how many matches?",
+    "ground_truth_answer": "49",
+    "valid_answers": [
+      "49",
+      "forty nine",
+      "forty-nine",
+      "49 matches",
+      "49 matches by Arsenal FC"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "440",
+    "query": "Who was the last person to buy Twitter?",
+    "ground_truth_answer": "Elon Musk",
+    "valid_answers": [
+      "Elon Musk",
+      "Elon Reeve Musk FRS"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "441",
+    "query": "In what city was the person currently acting as the U.S. speaker of house born?",
+    "ground_truth_answer": "Gastonia, North Carolina",
+    "valid_answers": [
+      "Gastonia, North Carolina",
+      "Gastonia"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "442",
+    "query": "Who is the chancellor of UMass Amherst?",
+    "ground_truth_answer": "Javier Reyes",
+    "valid_answers": [
+      "Javier Reyes"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "443",
+    "query": "Which language has the third largest population by total number of speakers?",
+    "ground_truth_answer": "Hindi",
+    "valid_answers": [
+      "Hindi"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "444",
+    "query": "How much does Costco Executive membership cost annually?",
+    "ground_truth_answer": "$120",
+    "valid_answers": [
+      "$120",
+      "$120.00 Annual",
+      "120 USD",
+      "$120 per year",
+      "$120 a year"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "445",
+    "query": "Who is the U.S. representative for New York's 12th congressional district?",
+    "ground_truth_answer": "Jerry Nadler",
+    "valid_answers": [
+      "Jerry Nadler",
+      "Jerrold Lewis Nadler",
+      "Democrat Jerry Nadler"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "446",
+    "query": "How long has Elon Musk been X Corp.'s CEO?",
+    "ground_truth_answer": "Elon Musk is no longer X Corp.'s CEO.",
+    "valid_answers": [
+      "Elon Musk is no longer X Corp.'s CEO."
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": true
+  },
+  {
+    "task_id": "447",
+    "query": "What company recently invented a way to speed up matrix multiplication via AI?",
+    "ground_truth_answer": "Deepmind",
+    "valid_answers": [
+      "Deepmind"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "448",
+    "query": "What is the name of the worldwide highest grossing Bollywood movie?",
+    "ground_truth_answer": "Dangal",
+    "valid_answers": [
+      "Dangal"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "449",
+    "query": "What is the most recently released Studio Ghibli film?",
+    "ground_truth_answer": "The Boy and the Heron",
+    "valid_answers": [
+      "The Boy and the Heron"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "450",
+    "query": "Who is the LA county sheriff?",
+    "ground_truth_answer": "Robert Luna",
+    "valid_answers": [
+      "Robert Luna",
+      "Robert G. Luna",
+      "Sheriff Robert Luna",
+      "Sheriff Robert G. Luna"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "451",
+    "query": "How many LA metro rail stations are there?",
+    "ground_truth_answer": "101",
+    "valid_answers": [
+      "101"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "452",
+    "query": "Which is the most recent team to advance to consecutive FIFA World Cup finals?",
+    "ground_truth_answer": "France",
+    "valid_answers": [
+      "France"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "453",
+    "query": "What is the best ever result by an African team at a FIFA World Cup?",
+    "ground_truth_answer": "fourth-place",
+    "valid_answers": [
+      "fourth-place",
+      "one of the four semi-finalists",
+      "semi-final"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "454",
+    "query": "Who has the most liked post on Instagram?",
+    "ground_truth_answer": "Lionel Messi",
+    "valid_answers": [
+      "Lionel Messi"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "455",
+    "query": "What is Cristiano Ronaldo's current club?",
+    "ground_truth_answer": "Al Nassr",
+    "valid_answers": [
+      "Al Nassr",
+      "Al Nassr FC"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "456",
+    "query": "Who is the highest-paid athlete in the world?",
+    "ground_truth_answer": "Cristiano Ronaldo",
+    "valid_answers": [
+      "Cristiano Ronaldo"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "457",
+    "query": "When was the most recent eruption of the world's largest active volcano?",
+    "ground_truth_answer": "November 27, 2022 - December 13, 2022",
+    "valid_answers": [
+      "November 27, 2022 - December 13, 2022",
+      "November 27, 2022",
+      "December 13, 2022",
+      "2022"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "458",
+    "query": "Who won the biggest single-tournament payday in tennis history?",
+    "ground_truth_answer": "Novak Djokovic",
+    "valid_answers": [
+      "Novak Djokovic"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "459",
+    "query": "How many active players have won at least five ATP Finals singles titles?",
+    "ground_truth_answer": "1",
+    "valid_answers": [
+      "1",
+      "one"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "460",
+    "query": "How many asteroids have been discovered before impacting Earth?",
+    "ground_truth_answer": "7",
+    "valid_answers": [
+      "7",
+      "seven"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "461",
+    "query": "Which country is currently at the top rank at the FIBA Men's World Ranking?",
+    "ground_truth_answer": "United States",
+    "valid_answers": [
+      "United States"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "462",
+    "query": "How many flights of the Space Launch System have been successfully launched?",
+    "ground_truth_answer": "1",
+    "valid_answers": [
+      "1",
+      "one"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "463",
+    "query": "How many Women's Rugby World Cup titles has New Zealand won?",
+    "ground_truth_answer": "six",
+    "valid_answers": [
+      "six"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "464",
+    "query": "What is Croatia's current national currency?",
+    "ground_truth_answer": "Euro",
+    "valid_answers": [
+      "Euro"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "465",
+    "query": "How many member states are there in the Eurozone?",
+    "ground_truth_answer": "20",
+    "valid_answers": [
+      "20",
+      "twenty"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "466",
+    "query": "Which country is the most recent member state of the Schengen Area?",
+    "ground_truth_answer": "Croatia",
+    "valid_answers": [
+      "Croatia"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "467",
+    "query": "Who directed the most films in the top 15 highest-grossing films of all time?",
+    "ground_truth_answer": "James Cameron",
+    "valid_answers": [
+      "James Cameron"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "468",
+    "query": "How many total Nazca geoglyphs have been discovered so far?",
+    "ground_truth_answer": "358",
+    "valid_answers": [
+      "358"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "469",
+    "query": "Who is the current leader of al-Qaeda?",
+    "ground_truth_answer": "Saif al-Adel",
+    "valid_answers": [
+      "Saif al-Adel"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "470",
+    "query": "Who is the most recent female recipient of the Fields Medal?",
+    "ground_truth_answer": "Maryna Viazovska",
+    "valid_answers": [
+      "Maryna Viazovska"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "471",
+    "query": "How many properties are there in the latest list of World Heritage in danger?",
+    "ground_truth_answer": "56",
+    "valid_answers": [
+      "56"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "472",
+    "query": "Which country has President Joe Biden visited the most during his presidency so far?",
+    "ground_truth_answer": "United Kingdom",
+    "valid_answers": [
+      "United Kingdom"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "473",
+    "query": "When will be the next common year starting on Saturday?",
+    "ground_truth_answer": "2033",
+    "valid_answers": [
+      "2033"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "474",
+    "query": "Who bought the most expensive 20th century artwork sold in a public sale?",
+    "ground_truth_answer": "Larry Gagosian",
+    "valid_answers": [
+      "Larry Gagosian",
+      "Larry Gagosian bought Andy Warhol's silk-screen painting Sage Blue Shot Marilyn (1964) at Christie's in New York City for $195.04 million"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "475",
+    "query": "What is the most expensive page of a comic book ever sold at auction?",
+    "ground_truth_answer": "Original artwork of Spider-Man in a black suit, by Mike Zeck",
+    "valid_answers": [
+      "Original artwork of Spider-Man in a black suit, by Mike Zeck"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "476",
+    "query": "How many times has The Pok\u00e9mon World Championships been held in Asia?",
+    "ground_truth_answer": "one",
+    "valid_answers": [
+      "one"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "477",
+    "query": "How many publicly traded American companies have, at any point, had a market capitalization in excess of $3 trillion?",
+    "ground_truth_answer": "one",
+    "valid_answers": [
+      "one"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "478",
+    "query": "What is the name of the world's fastest supercomputer?",
+    "ground_truth_answer": "Frontier",
+    "valid_answers": [
+      "Frontier"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "479",
+    "query": "Which is the second largest language edition of Wikipedia according to article count?",
+    "ground_truth_answer": "Cebuano",
+    "valid_answers": [
+      "Cebuano"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "480",
+    "query": "Where was the world's oldest DNA found?",
+    "ground_truth_answer": "Greenland",
+    "valid_answers": [
+      "Greenland"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "481",
+    "query": "What was the shortest war in history?",
+    "ground_truth_answer": "Anglo-Zanzibar War",
+    "valid_answers": [
+      "Anglo-Zanzibar War"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "482",
+    "query": "Where were the Summer Olympics held most recently?",
+    "ground_truth_answer": "Tokyo, Japan",
+    "valid_answers": [
+      "Tokyo, Japan"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "483",
+    "query": "On what date did Kendrick Lamar release his most recent studio album?",
+    "ground_truth_answer": "May 13, 2022",
+    "valid_answers": [
+      "May 13, 2022",
+      "May 13, 2022",
+      "May 13, 2022",
+      "13 May 2022",
+      "13 May 2022",
+      "05/13/2022",
+      "13/05/2022",
+      "13-05-2022",
+      "2022/05/13",
+      "2022/05/13"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "484",
+    "query": "In what country was the current World's Strongest Man born?",
+    "ground_truth_answer": "Canada",
+    "valid_answers": [
+      "Canada"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "485",
+    "query": "In what country was the most recent winner of the Nobel Prize for Literature born?",
+    "ground_truth_answer": "Norway",
+    "valid_answers": [
+      "Norway"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "486",
+    "query": "What was the Weeknd's last studio album titled?",
+    "ground_truth_answer": "Dawn FM",
+    "valid_answers": [
+      "Dawn FM"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "487",
+    "query": "What is Greg Egan's latest novel?",
+    "ground_truth_answer": "Scale",
+    "valid_answers": [
+      "Scale"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "488",
+    "query": "Which team holds the record for largest deficit overcome to win an NFL game?",
+    "ground_truth_answer": "Minnesota Vikings",
+    "valid_answers": [
+      "Minnesota Vikings"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "489",
+    "query": "Can women attend universities in Afghanistan?",
+    "ground_truth_answer": "No",
+    "valid_answers": [
+      "No"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "490",
+    "query": "What country became the latest country to adopt the Euro?",
+    "ground_truth_answer": "Croatia",
+    "valid_answers": [
+      "Croatia"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "491",
+    "query": "Which K-Pop artist has the most followers on Instagram?",
+    "ground_truth_answer": "Lisa from BLACKPINK",
+    "valid_answers": [
+      "Lisa from BLACKPINK"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "492",
+    "query": "Who is the most recent player to win both the PDC World Youth Championship and the PDC World Darts Championship?",
+    "ground_truth_answer": "Michael Smith",
+    "valid_answers": [
+      "Michael Smith"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "493",
+    "query": "What is the second highest-grossing Kannada movie of all time?",
+    "ground_truth_answer": "Kantara",
+    "valid_answers": [
+      "Kantara"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "494",
+    "query": "Tom Brady holds the NFL's single-season record for completions by successfully throwing how many passes?",
+    "ground_truth_answer": "490",
+    "valid_answers": [
+      "490"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "495",
+    "query": "Who is the oldest Brazilian president at the time of inauguration?",
+    "ground_truth_answer": "Luiz In\u00e1cio Lula da Silva",
+    "valid_answers": [
+      "Luiz In\u00e1cio Lula da Silva",
+      "Luiz In\u00e1cio da Silva",
+      "Lula"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "496",
+    "query": "How many presidents of the United States have lost reelection?",
+    "ground_truth_answer": "10",
+    "valid_answers": [
+      "10",
+      "ten"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "497",
+    "query": "What is the name of Indonesia's future capital city?",
+    "ground_truth_answer": "Nusantara",
+    "valid_answers": [
+      "Nusantara"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "498",
+    "query": "What month and year did Bitcoin reach its peak value?",
+    "ground_truth_answer": "November 2021",
+    "valid_answers": [
+      "November 2021",
+      "Nov 2021",
+      "11/2021"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  },
+  {
+    "task_id": "499",
+    "query": "Which country won the latest World Pastry Cup?",
+    "ground_truth_answer": "Japan",
+    "valid_answers": [
+      "Japan"
+    ],
+    "fact_type": "slow-changing",
+    "false_premise": false
+  }
+]
